@@ -1,5 +1,4 @@
 # MRPT Matlab bindings
----
 ## Compilation with Matlab support
 Firstly, BUILD_MATLAB option in Cmake should be activated in order to add all MRPT-Matlab functionalities and access different options.
 
