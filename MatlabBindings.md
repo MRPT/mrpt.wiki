@@ -9,5 +9,5 @@ The different available MEX applications to build are given with the prefix BUIL
 
 ## Some available applications
 
-1. mex-grabber
+1. **mex-grabber**
   A wrapper for usual rawlog-grabber app which allows to initialize any device supported by MRPT and take reads from Matlab.
