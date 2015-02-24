@@ -19,11 +19,9 @@ The different available MEX applications to build are given with the prefix BUIL
 2. In the *class_name* implementation file (and always with `#if MRPT_HAS_MATLAB` directive!):
   - Add **IMPLEMENTS_MEXPLUS_FROM**(*class_name*) to set a call to the class method *writeToMatlab* when the function **mexplus::from** is called with *class_name* argument.
   - Write custom implementation for **writeToMatlab** method. Here there is an example of typical implementation:
-````
+````C++
 #if MRPT_HAS_MATLAB
-// Add to implement mexplus::from template specialization
 IMPLEMENTS_MEXPLUS_FROM( mrpt::obs::CObservationImage )
-
 mxArray* CObservationImage::writeToMatlab() const
 {
 	const char* fields[] = {"ts","sensorLabel","image","pose","params"};
