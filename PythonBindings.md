@@ -2,19 +2,21 @@
 
 ## Note
 
-This is still a work in progress! Many classes are missing, but there are already enough to set up RBPF SLAM. Additionally there are already ROS extensions included, which makes the usage of the bindings in combination with ROS really easy and powerful. New classes will be added step by step.
+This is still a work in progress! Many classes are missing, but there are already enough to set up RBPF SLAM. Additionally, there are already ROS extensions included, which makes the usage of the bindings in combination with ROS really easy and powerful. New classes will be added step by step.
 
 ## Installation
-### from source
+### From source
 
-For now you have to build the bindings with the mrpt sources. Currently they are integrated into python-bindings branch. The requierements are found quite, to see if your system is ready to build the bindings, have a look at the summary. Missing dependencies should be listed there too. 
+For now you have to build the bindings with MRPT sources. Requirements are found and those missing are listed at he summary shown after running `cmake`. 
 
-#### requirements
-The python bindings are built using boost::python. So boost is a neccessary dependency. And of course pythonlibs itself.
-`sudo apt-get install libboost-python1.55-dev libpython2.7-dev`
+#### Requirements
+The python bindings are built using `boost::python`. So boost is a necessary dependency. And of course pythonlibs itself:
+
+    sudo apt-get install libboost-python-dev libpython-dev
+
 
 ### from apt
-It is planned to release the bindings as a several ubuntu (apt/deb) package.
+It is planned to release the bindings as Ubuntu (apt-deb) package.
 
 ## Usage
 
@@ -61,7 +63,7 @@ from pymrpt.poses import CPose3D
 sensor_pose = CPose3D()
 
 def scan_cb(scan):
-	global sensor_pose
+    global sensor_pose
     # create mrpt observation
     obs = CObservation2DRangeScan()
     # convert ROS LaserScan to MRPT CObservation2DRangeScan
