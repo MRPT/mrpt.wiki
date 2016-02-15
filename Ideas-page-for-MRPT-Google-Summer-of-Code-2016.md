@@ -22,10 +22,27 @@
 
 ## Ideas list for GSoC 2016
 
-### Integration of TP-Space reactive navigation into ROS `move_base` 
+### Task #1: Integration of TP-Space reactive navigation into ROS `move_base` 
 
 Use ROS pluginlib to integrate MRPT TP-Space reactive navigation as a local_planner in `move_base`
   * http://wiki.ros.org/move_base
   * http://www.mrpt.org/Obstacle_avoidance
   * There exists at present an independent ROS node for MRPT reactive navigation: [mrpt_reactivenav2d](http://wiki.ros.org/mrpt_reactivenav2d)
  
+
+### Task #2: Write a ROS Range-Bearing (2D/3D) EKF SLAM/Localization node
+
+Useful for features-based mapping and localization: laser corners
+This task only includes the definition of a generic SLAM/Localization node, without integration with real sensors. 
+
+### Task #3: Write a ROS Stereo-SLAM/Localization node
+
+Prerequisites: Task #2
+Based on artificial landmarks for robust operation.
+
+### Task #4: Write ROS RBPF-SLAM node(s)
+
+MRPT features RBPF-SLAM with different kinds of map models and sensors. Create ROS nodes for some practical cases: 
+  * LIDARs + occupancy grid maps. 
+  * Range-only sensors + beacon maps. 
+
