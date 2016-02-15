@@ -1,8 +1,6 @@
 ## General informacion on GSoC 2016
-
 * [GSoC2016 website](https://summerofcode.withgoogle.com/)
 * GSoC mailing list / Google group: https://groups.google.com/forum/#!forum/google-summer-of-code-discuss
-
 * [GSoC 2016 timeline](https://developers.google.com/open-source/gsoc/timeline):
   * ~~8 February, 2016 19:00 UTCMentoring organizations can begin submitting applications to Google.~~
   * 19 February 19:00 UTC Mentoring organization application deadline. **(TODO)**
@@ -24,6 +22,10 @@
 
 ## Ideas list for GSoC 2016
 
-  * Write me!
+### Integration of TP-Space reactive navigation into ROS `move_base` 
 
+Use ROS pluginlib to integrate MRPT TP-Space reactive navigation as a local_planner in `move_base`
+  * http://wiki.ros.org/move_base
+  * http://www.mrpt.org/Obstacle_avoidance
+  * There exists at present an independent ROS node for MRPT reactive navigation: [mrpt_reactivenav2d](http://wiki.ros.org/mrpt_reactivenav2d)
  
