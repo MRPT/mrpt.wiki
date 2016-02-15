@@ -6,7 +6,7 @@
 
 ## Miscelaneous links
 * [[How to contribute|HowToContribute]]: About pull-requests, coding style, etc.
-* [[GSoC2016]]
+* [[Google Summer of Code 2016 (GSoC2016)|MRPT-Google-Summer-of-Code-2016-(GSoC-2016)]]
 
 ## MRPT bindings docs
 
