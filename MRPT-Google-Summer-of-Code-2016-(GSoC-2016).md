@@ -1,6 +1,6 @@
 ## General informacion on GSoC 2016
 
-* GSoC2016 website  (To be published!)
+* [GSoC2016 website](https://summerofcode.withgoogle.com/)
 * GSoC mailing list / Google group: https://groups.google.com/forum/#!forum/google-summer-of-code-discuss
 
 * [GSoC 2016 timeline](https://developers.google.com/open-source/gsoc/timeline):
