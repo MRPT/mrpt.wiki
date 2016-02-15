@@ -22,6 +22,8 @@
   * 23 August - 29 August 19:00 UTC	Mentors submit final student evaluations.
   * 30 August	Final results of Google Summer of Code 2016 announced
 
+## Ideas list for GSoC 2016
 
+  * Write me!
 
  
