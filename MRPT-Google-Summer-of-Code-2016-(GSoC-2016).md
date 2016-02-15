@@ -4,7 +4,7 @@
 * GSoC mailing list / Google group: https://groups.google.com/forum/#!forum/google-summer-of-code-discuss
 
 * [GSoC 2016 timeline](https://developers.google.com/open-source/gsoc/timeline):
-  * 8 February, 2016 19:00 UTCMentoring organizations can begin submitting applications to Google.
+  * ~~8 February, 2016 19:00 UTCMentoring organizations can begin submitting applications to Google.~~
   * 19 February 19:00 UTC Mentoring organization application deadline. **(TODO)**
   * 20 February - 26 February	Google program administrators review organization applications.
   * 29 February 19:00 UTC	List of accepted mentoring organizations published on the Google Summer of Code 2016 site.
