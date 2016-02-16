@@ -12,7 +12,7 @@ Student projects **will be paid only if**:
     * Has, at least, stubbed out new functionality
     * Code has appropriate Doxygen documentation
     * Has a stubbed out example/tutorial/ROS launch file that builds/runs without errors
-    * It observes the recommendations in "[HowToContribute|How to contribute]", which include [C++ style suggestions](https://github.com/MRPT/mrpt/blob/master/doc/MRPT_Coding_Style.md).
+    * It observes the recommendations in "[How to contribute](https://github.com/MRPT/mrpt/wiki/HowToContribute)", which include [C++ style suggestions](https://github.com/MRPT/mrpt/blob/master/doc/MRPT_Coding_Style.md).
   * End of summer (23-29 August 2016): 
     * A complete pull request that builds, full Doxygen documentation, unit test if applicable, complete functionality.
     * A video (e.g. on YouTube) demonstrating your code.
