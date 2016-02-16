@@ -22,6 +22,7 @@ Student projects **will be paid only if**:
   - Don't forget including a coding portfolio of past/current projects and your GitHub username in your application.
   - Discuss the projects below, or your own ideas, in the [MRPT forum/mailing list](https://groups.google.com/forum/#!forum/mrpt-users).
   - Sign up in [GSoC](https://summerofcode.withgoogle.com/) and post your **project proposal** to the MRPT Organization.
+  - Rules say that all communications between students and mentors **should** happen in public: please, use the MRPT mailing list or GitHub comments in pull-requests or commits whenever possible.
 
 ***
 
