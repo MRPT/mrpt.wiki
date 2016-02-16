@@ -1,4 +1,4 @@
-**Important information for Students**
+### Important information for Students
 * [GSoC2016 website](https://summerofcode.withgoogle.com/). It is **fundamental** to read all rules and documents from Google before writing a proposal.
 * GSoC [mailing list](https://groups.google.com/forum/#!forum/google-summer-of-code-discuss): You can ask general questions here.
 * [GSoC 2016 timeline](https://developers.google.com/open-source/gsoc/timeline)
@@ -6,6 +6,16 @@
 
 Being accepted as a GSoC student is a quite competitive process. Please, if you wish to submit a proposal, consider becoming familiar with the involved technologies first. Simply copying and pasting from this page will not be accepted.
 
+### How you will be evaluated if you are an accepted student
+Student projects **will be paid only if**: 
+  * Midterm (20-27 June 2016): A pull request is requested that...
+    * Builds, ideally in travis-ci
+    * Has, at least, stubbed out new functionality
+    * Code has appropriate Doxygen documentation
+    * Has a stubbed out example/tutorial/ROS launch file that builds/runs without errors
+  * End of summer (23-29 August 2016): 
+    * A complete pull request that builds, full Doxygen documentation, unit test if applicable, complete functionality.
+    * A video (e.g. on YouTube) demonstrating your code.
 ***
 
 ### Ideas list for GSoC 2016
