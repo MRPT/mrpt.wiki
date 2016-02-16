@@ -1,4 +1,4 @@
-** Important information for Students **
+**Important information for Students**
 * [GSoC2016 website](https://summerofcode.withgoogle.com/). It is **fundamental** to read all rules and documents from Google before writing a proposal.
 * GSoC [mailing list](https://groups.google.com/forum/#!forum/google-summer-of-code-discuss): You can ask general questions here.
 * [GSoC 2016 timeline](https://developers.google.com/open-source/gsoc/timeline)
