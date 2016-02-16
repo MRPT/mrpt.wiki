@@ -18,10 +18,12 @@ Student projects **will be paid only if**:
 
 ### Students interested in applying
 
+  - Take your time to learn about MRPT. Try downloading it and launching demo applications, for example. 
+  - Take a look at the projects in the ["GSoC ideas page"](https://github.com/MRPT/mrpt/wiki/Ideas-page-for-MRPT-Google-Summer-of-Code-2016). Discuss those of your interest, or your own ideas, in the [MRPT forum/mailing list](https://groups.google.com/forum/#!forum/mrpt-users).
   - You **must already** be proficient in C++.
-  - Don't forget including a coding portfolio of past/current projects and your GitHub username in your application.
-  - Discuss the projects below, or your own ideas, in the [MRPT forum/mailing list](https://groups.google.com/forum/#!forum/mrpt-users).
   - Sign up in [GSoC](https://summerofcode.withgoogle.com/) and post your **project proposal** to the MRPT Organization.
+  - Read carefully about Google's student eligibility rules.
+  - Don't forget including a coding portfolio of past/current projects and your GitHub username in your application.
   - Rules say that all communications between students and mentors **should** happen in public: please, use the MRPT mailing list or GitHub comments in pull-requests or commits whenever possible.
 
 ***
