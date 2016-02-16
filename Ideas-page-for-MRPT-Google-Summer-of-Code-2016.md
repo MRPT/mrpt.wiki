@@ -5,6 +5,7 @@
 
 Being accepted as a GSoC student is a quite competitive process. Please, if you wish to submit a proposal, consider becoming familiar with the involved technologies first. Simply copying and pasting from this page will not be accepted.
 
+***
 
 ### Ideas list for GSoC 2016
 
@@ -12,12 +13,25 @@ Being accepted as a GSoC student is a quite competitive process. Please, if you 
 
 At present (Feb-2016), only a minimal part of MRPT functionality is available to ROS users, hence that many of the project ideas are aimed at **developing MRPT-powered ROS packages**.
 
+***
+
 #### Project #1: Robust SLAM/localization with artificial visual landmarks and stereo vision
 
-* **Brief description:** 
-* **Expected results**: 
-* **Knowledge prerequisites:**
+* **Brief description:** Design a set of ["QR code-like"](https://en.wikipedia.org/wiki/QR_code) bidimensional markers suitable for recognition from several meters away, write (or integrate existing) C++ code to detect and unequivocally identify them by some unique ID numbers in stereo images. 
+With all these, you can write code for automatically reconstruct the 3D pose (SE3) of all markers **and** the exact trajectory of the camera. This is called Bundle Adjustment or SLAM, and consists in solving an optimization problem, most of its pieces already implemented in MRPT. Also, once a map of markers is generated, one can run the optimization for the camera poses only, allowing accurate and robust localization, with applications to autonomous vehicle navigation, augmented reality, etc. 
+
+* **Expected results**:
+ * A new C++ class in `mrpt-vision` for QR-like markers detection. When finished, its integration into OpenCV will be considered.
+ * Generic new C++ classes in `mrpt-slam` for the SLAM and localization problems. 
+ * A working application capable of running the new methods on live or offline stereo visual datasets. 
+ * The method **must** work for professional stereo cameras (e.g. Bumblebee2). The organization will provide the student with stereo images of the markers designed by him/her. 
+ * The method **may** optionally also work with a pair of consumer-grade webcams, in the case the student wants to print his/her own markers for testing at home.
+
+* **Knowledge prerequisites:** C++, computer vision, OpenCV. Recommended: MRPT, numerical optimization.
+
 * **Difficulty level:** Middle
+
+***
 
 #### Project #2: Integration of MRPT reactive navigators into ROS `move_base`
 
@@ -29,6 +43,8 @@ At present (Feb-2016), only a minimal part of MRPT functionality is available to
 * **Knowledge prerequisites:** C++, GNU/Linux. Desirable: ROS, MRPT, vehicle kinematics.
 * **Difficulty level:** Challenging
 
+***
+
 #### Project #3: ROS package for 2D/3D range-bearing EKF SLAM/Localization
 
 Useful for features-based mapping and localization: laser corners
@@ -38,6 +54,8 @@ This task only includes the definition of a generic SLAM/Localization node, with
 * **Expected results**: 
 * **Knowledge prerequisites:**
 * **Difficulty level:**
+
+***
 
 #### Project #4: ROS package(s) for versatile RBPF-based SLAM
 
@@ -50,6 +68,7 @@ MRPT features RBPF-SLAM with different kinds of map models and sensors. Create R
 * **Knowledge prerequisites:**
 * **Difficulty level:**
 
+***
 
 ### New project template:
 
