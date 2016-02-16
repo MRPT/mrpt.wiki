@@ -12,17 +12,18 @@ Student projects **will be paid only if**:
     * Has, at least, stubbed out new functionality
     * Code has appropriate Doxygen documentation
     * Has a stubbed out example/tutorial/ROS launch file that builds/runs without errors
+    * It observes the recommendations in "[HowToContribute|How to contribute]", which include [C++ style suggestions](https://github.com/MRPT/mrpt/blob/master/doc/MRPT_Coding_Style.md).
   * End of summer (23-29 August 2016): 
     * A complete pull request that builds, full Doxygen documentation, unit test if applicable, complete functionality.
     * A video (e.g. on YouTube) demonstrating your code.
 
 ### Students interested in applying
 
+  - You **must already** be proficient in C++.
   - Take your time to learn about MRPT. Try downloading it and launching demo applications, for example. 
   - Take a look at the projects in the ["GSoC ideas page"](https://github.com/MRPT/mrpt/wiki/Ideas-page-for-MRPT-Google-Summer-of-Code-2016). Discuss those of your interest, or your own ideas, in the [MRPT forum/mailing list](https://groups.google.com/forum/#!forum/mrpt-users).
-  - You **must already** be proficient in C++.
-  - Sign up in [GSoC](https://summerofcode.withgoogle.com/) and post your **project proposal** to the MRPT Organization.
   - Read carefully about Google's student eligibility rules.
+  - Sign up in [GSoC](https://summerofcode.withgoogle.com/) and post your **project proposal** to the MRPT Organization. 
   - Don't forget including a coding portfolio of past/current projects and your GitHub username in your application.
   - Rules say that all communications between students and mentors **should** happen in public: please, use the MRPT mailing list or GitHub comments in pull-requests or commits whenever possible.
 
