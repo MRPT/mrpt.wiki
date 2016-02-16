@@ -1,4 +1,4 @@
-### Information for Students
+** Important information for Students **
 * [GSoC2016 website](https://summerofcode.withgoogle.com/). It is **fundamental** to read all rules and documents from Google before writing a proposal.
 * GSoC [mailing list](https://groups.google.com/forum/#!forum/google-summer-of-code-discuss): You can ask general questions here.
 * [GSoC 2016 timeline](https://developers.google.com/open-source/gsoc/timeline)
@@ -26,9 +26,7 @@ With all these, you can write code for automatically reconstruct the 3D pose (SE
  * A working application capable of running the new methods on live or offline stereo visual datasets. 
  * The method **must** work for professional stereo cameras (e.g. Bumblebee2). The organization will provide the student with stereo images of the markers designed by him/her. 
  * The method **may** optionally also work with a pair of consumer-grade webcams, in the case the student wants to print his/her own markers for testing at home.
-
 * **Knowledge prerequisites:** C++, computer vision, OpenCV, numerical optimization.
-
 * **Difficulty level:** Middle
 
 ***
