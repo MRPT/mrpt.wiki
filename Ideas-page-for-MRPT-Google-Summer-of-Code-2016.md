@@ -2,7 +2,6 @@
 * [GSoC2016 website](https://summerofcode.withgoogle.com/). It is **fundamental** to read all rules and documents from Google before writing a proposal.
 * GSoC [mailing list](https://groups.google.com/forum/#!forum/google-summer-of-code-discuss): You can ask general questions here.
 * [GSoC 2016 timeline](https://developers.google.com/open-source/gsoc/timeline)
-* [MRPT forum/mailing list](https://groups.google.com/forum/#!forum/mrpt-users)
 
 Being accepted as a GSoC student is a quite competitive process. Please, if you wish to submit a proposal, consider becoming familiar with the involved technologies first. Simply copying and pasting from this page will not be accepted.
 
@@ -16,6 +15,13 @@ Student projects **will be paid only if**:
   * End of summer (23-29 August 2016): 
     * A complete pull request that builds, full Doxygen documentation, unit test if applicable, complete functionality.
     * A video (e.g. on YouTube) demonstrating your code.
+
+### Students interested in applying
+
+  - You **must already** be proficient and program well in C++.
+  - Discuss the projects below, or your own ideas, in the [MRPT forum/mailing list](https://groups.google.com/forum/#!forum/mrpt-users).
+  - Sign up in [GSoC](https://summerofcode.withgoogle.com/) and post your **project proposal** to the MRPT Organization.
+
 ***
 
 ### Ideas list for GSoC 2016
