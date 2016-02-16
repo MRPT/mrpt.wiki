@@ -19,6 +19,7 @@ Student projects **will be paid only if**:
 ### Students interested in applying
 
   - You **must already** be proficient in C++.
+  - Don't forget including a coding portfolio of past/current projects and your GitHub username in your application.
   - Discuss the projects below, or your own ideas, in the [MRPT forum/mailing list](https://groups.google.com/forum/#!forum/mrpt-users).
   - Sign up in [GSoC](https://summerofcode.withgoogle.com/) and post your **project proposal** to the MRPT Organization.
 
@@ -29,6 +30,11 @@ Student projects **will be paid only if**:
 [MRPT](http://www.mrpt.org/) provides developers with portable and well-tested applications and C++ libraries covering data structures and algorithms employed in common robotics research areas. [ROS](http://ros.org/) (Robot Operating System), supported by the [OSRF](http://www.osrfoundation.org/) provides libraries and tools to help software developers create robot applications. It provides hardware abstraction, device drivers, libraries, visualizers, message-passing, package management, and more.
 
 At present (Feb-2016), only a minimal part of MRPT functionality is available to ROS users, hence that many of the project ideas are aimed at **developing MRPT-powered ROS packages**.
+
+List of potential mentors:
+  - Jose Luis Blanco ([jlblancoc](https://github.com/jlblancoc))
+  - Javier G. Monroy ([JGMonroy](https://github.com/JGMonroy))
+  - Jesus Briales ([jesusbriales](https://github.com/jesusbriales))
 
 ***
 
