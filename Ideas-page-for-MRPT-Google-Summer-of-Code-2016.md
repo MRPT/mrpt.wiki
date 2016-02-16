@@ -35,6 +35,7 @@ List of potential mentors:
   - Jose Luis Blanco ([jlblancoc](https://github.com/jlblancoc))
   - Javier G. Monroy ([JGMonroy](https://github.com/JGMonroy))
   - Jesus Briales ([jesusbriales](https://github.com/jesusbriales))
+  - Eduardo Fernandez-Moral ([EduFdez](https://github.com/EduFdez))
 
 ***
 
