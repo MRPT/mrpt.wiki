@@ -18,7 +18,7 @@ Student projects **will be paid only if**:
 
 ### Students interested in applying
 
-  - You **must already** be proficient and program well in C++.
+  - You **must already** be proficient in C++.
   - Discuss the projects below, or your own ideas, in the [MRPT forum/mailing list](https://groups.google.com/forum/#!forum/mrpt-users).
   - Sign up in [GSoC](https://summerofcode.withgoogle.com/) and post your **project proposal** to the MRPT Organization.
 
