@@ -33,15 +33,15 @@ With all these, you can write code for automatically reconstruct the 3D pose (SE
 
 ***
 
-#### Project #2: Integration of MRPT reactive navigators into ROS `move_base`
+#### Project #2: Integrate MRPT reactive navigators into ROS `move_base`
 
-* **Brief description:** Use ROS pluginlib to integrate MRPT TP-Space reactive navigation as a local_planner in `move_base`. Further reading:
+* **Brief description:** Use ROS pluginlib to integrate MRPT TP-Space reactive navigation for autonomous vehicles/robots as a local_planner in `move_base`. Further reading:
   * http://wiki.ros.org/move_base
   * http://www.mrpt.org/Obstacle_avoidance (Incl
   * There exists at present an independent ROS node for MRPT reactive navigation, [mrpt_reactivenav2d](http://wiki.ros.org/mrpt_reactivenav2d), but it is not integrated into `move_base` 
-* **Expected results**: Being able to invoke a 
+* **Expected results**: Being able to launch a navigation command in ROS' RViz so it is firstly processed by existing ROS global planners and the path followed locally by MRPT methods. Writing a good tutorial on ROS Wiki about the process would be also a great outcome.
 * **Knowledge prerequisites:** C++, GNU/Linux. Desirable: ROS, MRPT, vehicle kinematics.
-* **Difficulty level:** Challenging
+* **Difficulty level:** Middle-high.
 
 ***
 
@@ -53,7 +53,7 @@ This task only includes the definition of a generic SLAM/Localization node, with
 * **Brief description:** 
 * **Expected results**: 
 * **Knowledge prerequisites:**
-* **Difficulty level:**
+* **Difficulty level:** Middle.
 
 ***
 
@@ -66,7 +66,17 @@ MRPT features RBPF-SLAM with different kinds of map models and sensors. Create R
 * **Brief description:** 
 * **Expected results**: 
 * **Knowledge prerequisites:**
-* **Difficulty level:**
+* **Difficulty level:** Middle / Middle-high.
+
+***
+
+#### Project #5: Extend existing ROS packages for grabbing and playing back MRPT datasets
+
+* **Brief description:** [Many datasets](http://www.mrpt.org/robotics_datasets) are available in MRPT [Rawlog format](http://www.mrpt.org/Rawlog_Format) or can be imported to it (e.g. [Carmen](http://carmen.sourceforge.net/intro.html) logs). ROS log format (rosbag) is incompatible, so run-time or off-line conversion tools are required if Rawlog datasets want to be used in a ROS application.
+  * [mrpt_rawlog](http://wiki.ros.org/mrpt_rawlog) ROS wiki page of existing packages. Very limited set of sensors are implemented at present.
+* **Expected results**: Being able to view all/most sensory data from a complex Rawlog dataset, e.g. [Málaga Urban Dataset](http://www.mrpt.org/MalagaUrbanDataset), in ROS RViz. It may be done via run-time on-the-fly conversion (easier) or by a new command-line tool capable of converting among `rawlog` and `rosbag` formats (harder).
+* **Knowledge prerequisites:** ROS, C++.
+* **Difficulty level:** Low / Middle-Low.
 
 ***
 
