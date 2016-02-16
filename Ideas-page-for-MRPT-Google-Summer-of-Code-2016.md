@@ -27,7 +27,7 @@ With all these, you can write code for automatically reconstruct the 3D pose (SE
  * The method **must** work for professional stereo cameras (e.g. Bumblebee2). The organization will provide the student with stereo images of the markers designed by him/her. 
  * The method **may** optionally also work with a pair of consumer-grade webcams, in the case the student wants to print his/her own markers for testing at home.
 
-* **Knowledge prerequisites:** C++, computer vision, OpenCV. Recommended: MRPT, numerical optimization.
+* **Knowledge prerequisites:** C++, computer vision, OpenCV, numerical optimization.
 
 * **Difficulty level:** Middle
 
@@ -40,7 +40,7 @@ With all these, you can write code for automatically reconstruct the 3D pose (SE
   * http://www.mrpt.org/Obstacle_avoidance (Incl
   * There exists at present an independent ROS node for MRPT reactive navigation, [mrpt_reactivenav2d](http://wiki.ros.org/mrpt_reactivenav2d), but it is not integrated into `move_base` 
 * **Expected results**: Being able to launch a navigation command in ROS' RViz so it is firstly processed by existing ROS global planners and the path followed locally by MRPT methods. Writing a good tutorial on ROS Wiki about the process would be also a great outcome.
-* **Knowledge prerequisites:** C++, GNU/Linux. Desirable: ROS, MRPT, vehicle kinematics.
+* **Knowledge prerequisites:** C++, GNU/Linux, vehicle kinematics.
 * **Difficulty level:** Middle-high.
 
 ***
@@ -52,7 +52,7 @@ This task only includes the definition of a generic SLAM/Localization node, with
 
 * **Brief description:** 
 * **Expected results**: 
-* **Knowledge prerequisites:**
+* **Knowledge prerequisites:** C++, GNU/Linux.
 * **Difficulty level:** Middle.
 
 ***
@@ -65,7 +65,7 @@ MRPT features RBPF-SLAM with different kinds of map models and sensors. Create R
 
 * **Brief description:** 
 * **Expected results**: 
-* **Knowledge prerequisites:**
+* **Knowledge prerequisites:** C++, GNU/Linux.
 * **Difficulty level:** Middle / Middle-high.
 
 ***
@@ -75,7 +75,7 @@ MRPT features RBPF-SLAM with different kinds of map models and sensors. Create R
 * **Brief description:** [Many datasets](http://www.mrpt.org/robotics_datasets) are available in MRPT [Rawlog format](http://www.mrpt.org/Rawlog_Format) or can be imported to it (e.g. [Carmen](http://carmen.sourceforge.net/intro.html) logs). ROS log format (rosbag) is incompatible, so run-time or off-line conversion tools are required if Rawlog datasets want to be used in a ROS application.
   * [mrpt_rawlog](http://wiki.ros.org/mrpt_rawlog) ROS wiki page of existing packages. Very limited set of sensors are implemented at present.
 * **Expected results**: Being able to view all/most sensory data from a complex Rawlog dataset, e.g. [Málaga Urban Dataset](http://www.mrpt.org/MalagaUrbanDataset), in ROS RViz. It may be done via run-time on-the-fly conversion (easier) or by a new command-line tool capable of converting among `rawlog` and `rosbag` formats (harder).
-* **Knowledge prerequisites:** ROS, C++.
+* **Knowledge prerequisites:** C++, GNU/Linux.
 * **Difficulty level:** Low / Middle-Low.
 
 ***
@@ -89,9 +89,9 @@ MRPT features RBPF-SLAM with different kinds of map models and sensors. Create R
 
 * **Expected results**: A new GUI app should be able to load recent versions of MRPT simple maps as generated from ICP-SLAM or RBPF-SLAM. The app must allow inspecting the raw observations (at least, 2D LIDAR scans and monocular and stereo images) and generate one or more metric maps according to user-given parameters, e.g. 2D point clouds, 2D occupancy grid maps, a 3D octomap, etc.
 
-* **Knowledge prerequisites:** C++, experience with GUI design in Qt or wxWidgets.
+* **Knowledge prerequisites:** C++, GUI design (Qt or wxWidgets).
 
-* **Difficulty level:** Medium
+* **Difficulty level:** Medium-Low / Medium
 ***
 
 ### New project template:
