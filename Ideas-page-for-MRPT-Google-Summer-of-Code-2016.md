@@ -114,7 +114,7 @@ MRPT features RBPF-SLAM with different kinds of map models and sensors. Create R
 
 * **Brief description:** 
   * During 2005-2008 there existed a complex GUI application with this purpose called `SimpleMapsViewer`, but it was Windows-only (written in Borland C++ Builder!) so it was dropped when MRPT became crossplatform. 
-  * It is strongly recommended to have a look at a working snapshot of the old app (from 2008!) to get an idea of the expected basic functionality: (SimpleMapsViewer-MRPT-0.5.3-win32.zip)[http://ingmec.ual.es/~jlblanco/downloads/SimpleMapsViewer-MRPT-0.5.3-win32.zip] Use: Extract the ZIP, execute `SimpleMapsViewer.exe` and load the example map file `localization_demo.simplemap`.
+  * It is strongly recommended to have a look at a working snapshot of the old app (from 2008!) to get an idea of the expected basic functionality: [SimpleMapsViewer-MRPT-0.5.3-win32.zip](http://ingmec.ual.es/~jlblanco/downloads/SimpleMapsViewer-MRPT-0.5.3-win32.zip) Use: Extract the ZIP, execute `SimpleMapsViewer.exe` and load the example map file `localization_demo.simplemap`.
   * At present, the only similar app in MRPT is [observations2map](http://www.mrpt.org/list-of-mrpt-apps/application-observations2map/), which allows generating metric map but without a GUI and without edit possibilities.
 
 * **Expected results**: A new GUI app should be able to load recent versions of MRPT simple maps as generated from ICP-SLAM or RBPF-SLAM. The app must allow inspecting the raw observations (at least, 2D LIDAR scans and monocular and stereo images) and generate one or more metric maps according to user-given parameters, e.g. 2D point clouds, 2D occupancy grid maps, a 3D octomap, etc.
