@@ -122,6 +122,17 @@ MRPT features RBPF-SLAM with different kinds of map models and sensors. Create R
 * **Knowledge prerequisites:** C++, GUI design (Qt or wxWidgets).
 
 * **Difficulty level:** Middle
+
+***
+
+### Project #7: Port `mrpt::gui` GUI classes from wxWidgets to Qt
+
+* **Brief description:** 
+  - See also: https://github.com/MRPT/mrpt/issues/107 
+* **Expected results**: 
+* **Knowledge prerequisites:** C++, Qt.
+* **Difficulty level:** Easy
+
 ***
 
 ### New project template:
