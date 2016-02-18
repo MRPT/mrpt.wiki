@@ -1,7 +1,7 @@
 **Table of contents**
- * [Important information for Students](#important-information-for-students)
- * [Students interested in applying](#students-interested-in-applying)
- * [Ideas list for GSoC2016](#ideas-list-for-gsoc-2016)
+ * [1. Important information for Students](#important-information-for-students)
+ * [2. Students interested in applying](#students-interested-in-applying)
+ * [3. Ideas list for GSoC2016](#ideas-list-for-gsoc-2016)
 
 ### Important information for Students
 * [GSoC2016 website](https://summerofcode.withgoogle.com/). It is **fundamental** to read all rules and documents from Google before writing a proposal.
