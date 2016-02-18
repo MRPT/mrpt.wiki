@@ -110,7 +110,7 @@ MRPT features RBPF-SLAM with different kinds of map models and sensors. Create R
 
 ***
 
-### Project #6: New GUI app to visualize and edit robot-made maps
+#### Project #6: New GUI app to visualize and edit robot-made maps
 
 * **Brief description:** 
   * During 2005-2008 there existed a complex GUI application with this purpose called `SimpleMapsViewer`, but it was Windows-only (written in Borland C++ Builder!) so it was dropped when MRPT became crossplatform. 
@@ -125,7 +125,7 @@ MRPT features RBPF-SLAM with different kinds of map models and sensors. Create R
 
 ***
 
-### Project #7: Port `mrpt::gui` GUI classes from wxWidgets to Qt
+#### Project #7: Port `mrpt::gui` GUI classes from wxWidgets to Qt
 
 * **Brief description:** 
   - See also: https://github.com/MRPT/mrpt/issues/107 
@@ -135,7 +135,7 @@ MRPT features RBPF-SLAM with different kinds of map models and sensors. Create R
 
 ***
 
-### New project template:
+#### New project template:
 
 * **Brief description:** 
 * **Expected results**: 
