@@ -85,8 +85,8 @@ With all these, you can write code for automatically reconstruct the 3D pose (SE
 Useful for features-based mapping and localization: laser corners
 This task only includes the definition of a generic SLAM/Localization node, without integration with real sensors. 
 
-* **Brief description:** 
-* **Expected results**: 
+* **Brief description:** MRPT features [C++ classes](http://reference.mrpt.org/stable/classmrpt_1_1slam_1_1_c_range_bearing_k_f_s_l_a_m.html), a [command-line application](http://www.mrpt.org/list-of-mrpt-apps/application-kf-slam/) and a [GUI application](https://www.youtube.com/watch?v=IHGcW_DCaps) implementing localization and SLAM for mobile robots (or hand-held cameras/sensors) and features-based maps. Nothing of which is exposed in ROS, and to the best of our knowledge, there exist no other ROS nodes exposing such sensor-agnostic, generic algorithms.
+* **Expected results**: ROS messages and nodes for 2D/3D SLAM and localization. Perhaps different ROS nodes will have to be written for each type of problem. Tutorial and/or demo based on simulator data. Optionally, use real data from LIDAR corner detectors, feature points from stereo camera, etc. to show the algorithm working in real-world conditions.
 * **Knowledge prerequisites:** C++, GNU/Linux.
 * **Difficulty level:** Middle.
 
@@ -143,7 +143,7 @@ MRPT features RBPF-SLAM with different kinds of map models and sensors. Create R
 #### Project #8: Algorithm improvements to KD-Tree module
 
 * **Brief description:** [`nanoflann`](https://github.com/jlblancoc/nanoflann/) is a children project from MRPT, born as a smaller and faster version of the widely-used (OpenCV, PCL) FLANN C++ library for kd-tree neighbor search. `nanoflann` is especially efficient for **finding nearest neighbors** in 2D/3D point clouds, an operation at the heart of most [ICP algorithms](https://en.wikipedia.org/wiki/Iterative_closest_point) for robot SLAM and localization. 
-A key feature missing from `nanoflann` is the ability to support dynamic point clouds: at present, adding just 1 point to a pointcloud of 1e6 points would force rebuilding the kd-tree index, a costly operation. The goal of this project would be, among other minor improvements, the introduction of two **dynamic strategies**: (a) rebuild threshold, and (b) the logarithm method. In theory, (b) is better, but both should be implemented and benchmarked, among them, and other kd-tree C++ libraries, so we could be an informed decision about which is the most efficient implementation we should use in MRPT and other robotics software.
+A key feature missing from `nanoflann` is the ability to support dynamic point clouds: at present, adding just 1 point to a pointcloud of 1e6 points would force rebuilding the kd-tree index, a costly operation. The goal of this project would be, among other minor improvements, the introduction of two **dynamic strategies**: (a) rebuild threshold, and (b) the [logarithm method](http://www.cse.cuhk.edu.hk/~taoyf/course/wst501/notes/lec11.pdf). In theory, (b) is better, but both should be implemented and benchmarked, among them, and other kd-tree C++ libraries, so we could be an informed decision about which is the most efficient implementation we should use in MRPT and other robotics software.
 In the way, `nanoflann` could be renamed something else, like `libkdt` or anything even more creative!
 * **Expected results**: An improved version of `nanoflann`, capable of handling dynamic datasets efficiently. MRPT ICP, perhaps after modifications, should build against the new kd-tree code. The results of the above mentioned benchmark, along with run-time improvements of ICP runs over public datasets of 3D point clouds.
 * **Knowledge prerequisites:** C++, algorithms complexity analysis.
