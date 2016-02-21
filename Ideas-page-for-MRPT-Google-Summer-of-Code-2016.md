@@ -132,11 +132,22 @@ MRPT features RBPF-SLAM with different kinds of map models and sensors. Create R
 
 #### Project #7: Port `mrpt::gui` GUI classes from wxWidgets to Qt
 
-* **Brief description:** 
+* **Brief description:** MRPT offers C++ classes under `[mrpt::gui](http://reference.mrpt.org/devel/group__mrpt__gui__grp.html)` for easily prototyping command-line apps capable of 2D and 3D rendering, without having to worry about message loops, multithreading, etc. All this runs behind scenes. At present, MRPT classes built upon wxWidgets GUI components. However, there exist other nice Qt alternatives, especially for 2D plots, so porting the code to Qt would be a great improvement. 
   - See also: https://github.com/MRPT/mrpt/issues/107 
-* **Expected results**: 
+* **Expected results**: `mrpt::gui` should build with wxWidgets **or** Qt, and the user API should be unaffected by the underlying GUI library. All existing examples and apps should compile with the new Qt GUI and run without problems.
 * **Knowledge prerequisites:** C++, Qt.
 * **Difficulty level:** Easy
+
+***
+
+#### Project #8: Algorithm improvements to KD-Tree module
+
+* **Brief description:** [`nanoflann`](https://github.com/jlblancoc/nanoflann/) is a children project from MRPT, born as a smaller and faster version of the widely-used (OpenCV, PCL) FLANN C++ library for kd-tree neighbor search. `nanoflann` is especially efficient for **finding nearest neighbors** in 2D/3D point clouds, an operation at the heart of most [ICP algorithms](https://en.wikipedia.org/wiki/Iterative_closest_point) for robot SLAM and localization. 
+A key feature missing from `nanoflann` is the ability to support dynamic point clouds: at present, adding just 1 point to a pointcloud of 1e6 points would force rebuilding the kd-tree index, a costly operation. The goal of this project would be, among other minor improvements, the introduction of two **dynamic strategies**: (a) rebuild threshold, and (b) the logarithm method. In theory, (b) is better, but both should be implemented and benchmarked, among them, and other kd-tree C++ libraries, so we could be an informed decision about which is the most efficient implementation we should use in MRPT and other robotics software.
+In the way, `nanoflann` could be renamed something else, like `libkdt` or anything even more creative!
+* **Expected results**: An improved version of `nanoflann`, capable of handling dynamic datasets efficiently. MRPT ICP, perhaps after modifications, should build against the new kd-tree code. The results of the above mentioned benchmark, along with run-time improvements of ICP runs over public datasets of 3D point clouds.
+* **Knowledge prerequisites:** C++, algorithms complexity analysis.
+* **Difficulty level:** Middle.
 
 ***
 
