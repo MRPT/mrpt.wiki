@@ -70,6 +70,8 @@ With all these, you can write code for automatically reconstruct the 3D pose (SE
 
 #### Project #2: Integrate MRPT reactive navigators into ROS `move_base`
 
+![mrpt_reactivenav2d](http://img.youtube.com/vi/9iohyHqGc0g/mqdefault.jpg)
+
 * **Brief description:** Use ROS pluginlib to integrate MRPT TP-Space reactive navigation for autonomous vehicles/robots as a local_planner in `move_base`. Further reading:
   * http://wiki.ros.org/move_base
   * http://www.mrpt.org/Obstacle_avoidance (Incl
@@ -81,6 +83,8 @@ With all these, you can write code for automatically reconstruct the 3D pose (SE
 ***
 
 #### Project #3: ROS package for 2D/3D range-bearing EKF SLAM/Localization
+
+![3d-ekf-slam-snapshot](http://img.youtube.com/vi/eOkzd_i_-ps/mqdefault.jpg)
 
 Useful for features-based mapping and localization: laser corners
 This task only includes the definition of a generic SLAM/Localization node, without integration with real sensors. 
@@ -94,18 +98,24 @@ This task only includes the definition of a generic SLAM/Localization node, with
 
 #### Project #4: ROS package(s) for versatile RBPF-based SLAM
 
-MRPT features RBPF-SLAM with different kinds of map models and sensors. Create ROS nodes for some practical cases: 
+![ro-slam](http://img.youtube.com/vi/CcW2D4kN3E4/mqdefault.jpg)
+
+* **Brief description:**  MRPT features [RBPF-SLAM](http://www.mrpt.org/tutorials/slam-algorithms/rbpf-slam_algorithms/) with different kinds of map models and sensors. This project consists in creating ROS nodes for some practical cases:  
   * LIDARs + occupancy grid maps. 
   * Range-only sensors + beacon maps. 
-
-* **Brief description:** 
-* **Expected results**: 
+* **Expected results**: Working ROS node(s) for, at least: 
+  * SLAM with LIDAR and 2D grid maps / point clouds (user-selectable)
+  * SLAM with range-only sensors (new ROS messages may have to be defined)
+  * Localization with range-only / RFID sensors and odometry.
+ All those nodes must be proven to work with simulated data and, where possible, real datasets.
 * **Knowledge prerequisites:** C++, GNU/Linux.
 * **Difficulty level:** Middle / Middle-high.
 
 ***
 
 #### Project #5: Extend existing ROS packages for grabbing and playing back MRPT datasets
+
+![mrpt-datasets](http://img.youtube.com/vi/RZhMZWRplO0/mqdefault.jpg)
 
 * **Brief description:** [Many datasets](http://www.mrpt.org/robotics_datasets) are available in MRPT [Rawlog format](http://www.mrpt.org/Rawlog_Format) or can be imported to it (e.g. [Carmen](http://carmen.sourceforge.net/intro.html) logs). ROS log format (rosbag) is incompatible, so run-time or off-line conversion tools are required if Rawlog datasets want to be used in a ROS application.
   * [mrpt_rawlog](http://wiki.ros.org/mrpt_rawlog) ROS wiki page of existing packages. Very limited set of sensors are implemented at present.
@@ -132,6 +142,8 @@ MRPT features RBPF-SLAM with different kinds of map models and sensors. Create R
 
 #### Project #7: Port `mrpt::gui` GUI classes from wxWidgets to Qt
 
+![mrpt_screenshot_example_opengl_objects_demo](http://www.mrpt.org/wp-content/uploads/2013/10/screenshot_example_opengl_objects_demo.png)
+
 * **Brief description:** MRPT offers C++ classes under `[mrpt::gui](http://reference.mrpt.org/devel/group__mrpt__gui__grp.html)` for easily prototyping command-line apps capable of 2D and 3D rendering, without having to worry about message loops, multithreading, etc. All this runs behind scenes. At present, MRPT classes built upon wxWidgets GUI components. However, there exist other nice Qt alternatives, especially for 2D plots, so porting the code to Qt would be a great improvement. 
   - See also: https://github.com/MRPT/mrpt/issues/107 
 * **Expected results**: `mrpt::gui` should build with wxWidgets **or** Qt, and the user API should be unaffected by the underlying GUI library. All existing examples and apps should compile with the new Qt GUI and run without problems.
@@ -140,7 +152,9 @@ MRPT features RBPF-SLAM with different kinds of map models and sensors. Create R
 
 ***
 
-#### Project #8: Algorithm improvements to KD-Tree module
+#### Project #8: Algorithm improvements to KD-Tree module: applications to ICP
+
+![mrpt_icp_demo](http://img.youtube.com/vi/GA06nU3drhc/mqdefault.jpg)
 
 * **Brief description:** [`nanoflann`](https://github.com/jlblancoc/nanoflann/) is a children project from MRPT, born as a smaller and faster version of the widely-used (OpenCV, PCL) FLANN C++ library for kd-tree neighbor search. `nanoflann` is especially efficient for **finding nearest neighbors** in 2D/3D point clouds, an operation at the heart of most [ICP algorithms](https://en.wikipedia.org/wiki/Iterative_closest_point) for robot SLAM and localization. 
 A key feature missing from `nanoflann` is the ability to support dynamic point clouds: at present, adding just 1 point to a pointcloud of 1e6 points would force rebuilding the kd-tree index, a costly operation. The goal of this project would be, among other minor improvements, the introduction of two **dynamic strategies**: (a) rebuild threshold, and (b) the [logarithm method](http://www.cse.cuhk.edu.hk/~taoyf/course/wst501/notes/lec11.pdf). In theory, (b) is better, but both should be implemented and benchmarked, among them, and other kd-tree C++ libraries, so we could be an informed decision about which is the most efficient implementation we should use in MRPT and other robotics software.
