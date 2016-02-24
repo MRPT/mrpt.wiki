@@ -59,7 +59,7 @@ With all these, you can write code for automatically reconstruct the 3D pose (SE
 
 * **Expected results**:
  * A new C++ class in `mrpt-vision` for QR-like markers detection. When finished, its integration into OpenCV will be considered.
- * Generic new C++ classes in `mrpt-slam` for the SLAM and localization problems. 
+ * Generic new C++ classes in `mrpt-slam` for SLAM and localization with visual markers.
  * A working application capable of running the new methods on live or offline stereo visual datasets. 
  * The method **must** work for professional stereo cameras (e.g. Bumblebee2). The organization will provide the student with stereo images of the markers designed by him/her. 
  * The method **may** optionally also work with a pair of consumer-grade webcams, in the case the student wants to print his/her own markers for testing at home.
@@ -74,7 +74,7 @@ With all these, you can write code for automatically reconstruct the 3D pose (SE
 
 * **Brief description:** Use ROS pluginlib to integrate MRPT TP-Space reactive navigation for autonomous vehicles/robots as a local_planner in `move_base`. Further reading:
   * http://wiki.ros.org/move_base
-  * http://www.mrpt.org/Obstacle_avoidance (Incl
+  * http://www.mrpt.org/Obstacle_avoidance
   * There exists at present an independent ROS node for MRPT reactive navigation, [mrpt_reactivenav2d](http://wiki.ros.org/mrpt_reactivenav2d), but it is not integrated into `move_base` 
 * **Expected results**: Being able to launch a navigation command in ROS' RViz so it is firstly processed by existing ROS global planners and the path followed locally by MRPT methods. Writing a good tutorial on ROS Wiki about the process would be also a great outcome.
 * **Knowledge prerequisites:** C++, GNU/Linux, vehicle kinematics.
