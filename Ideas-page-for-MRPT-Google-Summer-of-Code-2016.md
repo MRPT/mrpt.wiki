@@ -58,7 +58,7 @@ List of potential mentors:
 With all these, you can write code for automatically reconstruct the 3D pose (SE3) of all markers **and** the exact trajectory of the camera. This is called Bundle Adjustment or SLAM, and consists in solving an optimization problem, most of its pieces already implemented in MRPT. Also, once a map of markers is generated, one can run the optimization for the camera poses only, allowing accurate and robust localization, with applications to autonomous vehicle navigation, augmented reality, etc. 
 
 * **Expected results**:
- * A new C++ class in `mrpt-vision` for QR-like markers detection. When finished, its integration into OpenCV will be considered.
+ * A new C++ class in `mrpt-detectors` for QR-like markers detection. When finished, its integration into OpenCV will be considered.
  * Generic new C++ classes in `mrpt-slam` for SLAM and localization with visual markers.
  * A working application capable of running the new methods on live or offline stereo visual datasets. 
  * The method **must** work for professional stereo cameras (e.g. Bumblebee2). The organization will provide the student with stereo images of the markers designed by him/her. 
