@@ -7,6 +7,8 @@
 * [GSoC2016 website](https://summerofcode.withgoogle.com/). It is **fundamental** to read all rules and documents from Google before writing a proposal.
 * GSoC [mailing list](https://groups.google.com/forum/#!forum/google-summer-of-code-discuss): You can ask general questions here.
 * [GSoC 2016 timeline](https://developers.google.com/open-source/gsoc/timeline)
+  * 29th Feb 2016: MRPT [got accepted](https://summerofcode.withgoogle.com/organizations/4571784716222464/) as a GSOC 2016 organization!
+  * 14th to 25th Mar 2016: **Students can apply in this period only!**
 
 Being accepted as a GSoC student is a quite competitive process. Please, if you wish to submit a proposal, consider becoming familiar with the involved technologies first. Simply copying and pasting from this page will not be accepted.
 
