@@ -80,7 +80,7 @@ With all these, you can write code for automatically reconstruct the 3D pose (SE
   * There exists at present an independent ROS node for MRPT reactive navigation, [mrpt_reactivenav2d](http://wiki.ros.org/mrpt_reactivenav2d), but it is not integrated into `move_base` 
 * **Expected results**: Being able to launch a navigation command in ROS' RViz so it is firstly processed by existing ROS global planners and the path followed locally by MRPT methods. Writing a good tutorial on ROS Wiki about the process would be also a great outcome.
 * **Knowledge prerequisites:** C++, GNU/Linux, vehicle kinematics.
-* **Difficulty level:** Middle-high.
+* **Difficulty level:** Middle.
 
 ***
 
@@ -88,8 +88,7 @@ With all these, you can write code for automatically reconstruct the 3D pose (SE
 
 ![3d-ekf-slam-snapshot](http://img.youtube.com/vi/eOkzd_i_-ps/mqdefault.jpg)
 
-Useful for features-based mapping and localization: laser corners
-This task only includes the definition of a generic SLAM/Localization node, without integration with real sensors. 
+Useful for features-based mapping and localization: LIDAR-based corners, visual features from stereo images, etc.
 
 * **Brief description:** MRPT features [C++ classes](http://reference.mrpt.org/stable/classmrpt_1_1slam_1_1_c_range_bearing_k_f_s_l_a_m.html), a [command-line application](http://www.mrpt.org/list-of-mrpt-apps/application-kf-slam/) and a [GUI application](https://www.youtube.com/watch?v=IHGcW_DCaps) implementing localization and SLAM for mobile robots (or hand-held cameras/sensors) and features-based maps. Nothing of which is exposed in ROS, and to the best of our knowledge, there exist no other ROS nodes exposing such sensor-agnostic, generic algorithms.
 * **Expected results**: ROS messages and nodes for 2D/3D SLAM and localization. Perhaps different ROS nodes will have to be written for each type of problem. Tutorial and/or demo based on simulator data. Optionally, use real data from LIDAR corner detectors, feature points from stereo camera, etc. to show the algorithm working in real-world conditions.
