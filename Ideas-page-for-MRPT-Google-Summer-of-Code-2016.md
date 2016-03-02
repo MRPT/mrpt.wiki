@@ -166,6 +166,24 @@ In the way, `nanoflann` could be renamed something else, like `libkdt` or anythi
 
 ***
 
+#### Project #9: Implement `icp-graph-slam`
+
+* **Brief description:** Write me!
+* **Expected results**: 
+* **Knowledge prerequisites:**
+* **Difficulty level:** Middle/High
+
+***
+
+#### Project #10: Implement `icp-graph-slam`
+
+* **Brief description:** Write me!
+* **Expected results**: 
+* **Knowledge prerequisites:**
+* **Difficulty level:** Middle/High
+
+***
+
 #### New project template:
 
 * **Brief description:** 
