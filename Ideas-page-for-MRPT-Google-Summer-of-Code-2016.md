@@ -56,7 +56,7 @@ List of potential mentors:
 
 #### Project #1: Robust SLAM/localization with artificial visual landmarks and stereo vision
 
-* **Brief description:** Design a set of ["QR code-like"](https://en.wikipedia.org/wiki/QR_code) bidimensional markers suitable for recognition from several meters away, write (or integrate existing) C++ code to detect and unequivocally identify them by some unique ID numbers in stereo images. A set of non-aligned points (a bidi array of corners?) must be detected with (sub)pixel accuracy to enable the optimization algorithm to converge to a non-degenerate solution.
+* **Brief description:** Design a set of ["QR code-like"](https://en.wikipedia.org/wiki/QR_code) bidimensional markers suitable for recognition from several meters away, write (or integrate existing? [AprilTags](https://april.eecs.umich.edu/wiki/index.php/AprilTags)?) C++ code to detect and unequivocally identify them by some unique ID numbers in stereo images. A set of non-aligned points (a bidi array of corners?) must be detected with (sub)pixel accuracy to enable the optimization algorithm to converge to a non-degenerate solution.
 With all these, you can write code for automatically reconstruct the 3D pose (SE3) of all markers **and** the exact trajectory of the camera. This is called Bundle Adjustment or SLAM, and consists in solving an optimization problem, most of its pieces already implemented in MRPT. Also, once a map of markers is generated, one can run the optimization for the camera poses only, allowing accurate and robust localization, with applications to autonomous vehicle navigation, augmented reality, etc. 
 
 * **Expected results**:
