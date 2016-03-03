@@ -32,8 +32,9 @@ Student projects **will be paid only if**:
   - Read carefully about Google's student eligibility rules.
   - Sign up in [GSoC](https://summerofcode.withgoogle.com/) and post your **project proposal** to the MRPT Organization. Your proposal **should include**: 
     - A coding portfolio of past/current projects.
-    - Your GitHub username.
+    - Your GitHub/GitLab/... username.
     - A detailed description of your project proposal, including initial plans for research directions and a list of key and optional features to be coded as time permits.
+    - Will you be working full-time on the project during the summer? Will you have other commitments too (a second job, classes, etc)?
     - Why do you feel motivated to undertake this particular project? :-)
 
 Rules say that all communications between students and mentors **should** happen in public: please, use the MRPT mailing list or GitHub comments in pull-requests or commits whenever possible, before and during GSoC.
