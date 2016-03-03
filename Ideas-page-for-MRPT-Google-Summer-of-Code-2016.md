@@ -166,20 +166,18 @@ In the way, `nanoflann` could be renamed something else, like `libkdt` or anythi
 
 ***
 
-#### Project #9: Implement `icp-graph-slam`
+#### Project #9: Implement a generic `graph-slam` engine, particularized for 2D/3D ICP-based graph-SLAM
+![mrpt-graph-slam](http://i3.ytimg.com/vi/2Rf2mWUdnEE/hqdefault.jpg)
 
-* **Brief description:** Write me!
-* **Expected results**: 
-* **Knowledge prerequisites:**
-* **Difficulty level:** Middle/High
+* **Brief description:** The goal is writing a C++ class capable of processing a sequence of observations (odometry, LIDAR scans, images, etc.), decide how often to insert new keyframes (robot poses) in a graph-SLAM map, launch loop-closure detectors (based on ICP, gridmap matching, or visual clues) and optimize the global map. It should be capable of handling small and mid-sized SLAM problems, so it would become an invaluable tool for practical roboticists. 
 
-***
+**Resources:** An attempt to create such an engine was already made in 2014 but it was abandoned. The branch was deleted but is still reachable [here](https://github.com/MRPT/mrpt/pull/55/files). Take a look at the files  `libs/graphslam/include/mrpt/graphslam/GraphSlamEngine.h`, `libs/graphslam/include/mrpt/graphslam/deciders.h`, `libs/graphslam/include/mrpt/graphslam/f2f_match_icp_2d.h`,... to get an idea of one possible implementation. 
 
-#### Project #10: Implement `icp-graph-slam`
+Start studing the "C++ code" section in http://www.mrpt.org/Graph-SLAM_maps
+Ideally, the framework should use the current graph SLAM implementation in `mrpt::graphslam`. Using `g2o` may be acceptable as well, but it would introduce new dependencies into MRPT and might complicate building it under Windows, which is a problem for MRPT where we try to support both GNU/Linux and Windows.
 
-* **Brief description:** Write me!
-* **Expected results**: 
-* **Knowledge prerequisites:**
+* **Expected results**: The code should be able to process some datasets with odometry and 2D LIDAR, starting with the simple short loop in [`2006-01ENE-21-SENA_Telecom%20Faculty_one_loop_only.rawlog`](https://github.com/MRPT/mrpt/blob/master/share/mrpt/datasets/2006-01ENE-21-SENA_Telecom%20Faculty_one_loop_only.rawlog) but also with more complex ones like [Kenmore dataset](http://www.mrpt.org/Dataset_Kenmore_decimated_with_estimated_odometry).
+* **Knowledge prerequisites:** C++, graphSLAM
 * **Difficulty level:** Middle/High
 
 ***
