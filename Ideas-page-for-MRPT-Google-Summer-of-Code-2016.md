@@ -79,6 +79,7 @@ With all these, you can write code for automatically reconstruct the 3D pose (SE
   * http://wiki.ros.org/move_base
   * http://www.mrpt.org/Obstacle_avoidance
   * There exists at present an independent ROS node for MRPT reactive navigation, [mrpt_reactivenav2d](http://wiki.ros.org/mrpt_reactivenav2d), but it is not integrated into `move_base` 
+  * If possible, integrate the new method in [ticket #174](https://github.com/MRPT/mrpt/issues/174) for a safer navigation.
 * **Expected results**: Being able to launch a navigation command in ROS' RViz so it is firstly processed by existing ROS global planners and the path followed locally by MRPT methods. Writing a good tutorial on ROS Wiki about the process would be also a great outcome.
 * **Knowledge prerequisites:** C++, GNU/Linux, vehicle kinematics.
 * **Difficulty level:** Middle.
