@@ -174,12 +174,16 @@ In the way, `nanoflann` could be renamed something else, like `libkdt` or anythi
 * **Brief description:** The goal is writing a C++ class capable of processing a sequence of observations (odometry, LIDAR scans, images, etc.), decide how often to insert new keyframes (robot poses) in a graph-SLAM map, launch loop-closure detectors (based on ICP, gridmap matching, or visual clues) and optimize the global map. It should be capable of handling small and mid-sized SLAM problems, so it would become an invaluable tool for practical roboticists. 
 
 Such a complete SLAM system would comprise **two parts**, which should ideally be user-selectable independently: 
+
 1. **SLAM frontend:** For each kind of sensory data, process it and extract a discrete set of "observations". Examples: 
+
   * A front-end for 2D laser scanners may perform ICP to other scans -> observation = relative 2D/3D poses to nearby nodes. (*The GSoC code should implement at least this one*)
   * A front-end for 2D scanners may extract FLIRT featuers -> observation = relative (range-bearing) landmarks with a descriptor. 
   * Stereo images, BRIEF detector -> observation = relative position of 3D features with descriptors. 
   * etc...
+
 2. **SLAM backend:** Accept definitions of new robot keyframes/nodes, optionally also landmarks (e.g. the LIDAR ICP frontend does not require landmarks) and constraint edges among them. The API should be general so we can plug in here one or another SLAM backend implementation easily. Supported backends: 
+
   * MRPT `mrpt::graphslam` Levenberg-Marquardt graph-SLAM optimizer (at minimum this one must be supported so the entire framework does not require more 3rd party dependencies). 
   * Optionally, other 3rd party solvers: g2o, iSAM2, etc. 
 
