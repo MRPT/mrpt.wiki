@@ -175,23 +175,22 @@ In the way, `nanoflann` could be renamed something else, like `libkdt` or anythi
 
 Such a complete SLAM system would comprise **two parts**, which should ideally be user-selectable independently: 
 
-1. **SLAM frontend:** For each kind of sensory data, process it and extract a discrete set of "observations". Examples: 
-
+1. **SLAM frontend:** For each kind of sensory data, process it and extract a discrete set of "observations". 
+  The frontend must also face the difficult problem of detecting **loop closures** (refer to SLAM literature for the meaning of this term). Naturally, loop closure detection algorithm is strongly dependent on the nature of sensors, so different methods may be selected by the user. It is foreseeable that these methods will have a few magic parameters and thresholds, the number of such should be reduced as much as possible. (*The GSoC must implement **at least one** LC method, e.g. based on [grid-map matching](http://www.mrpt.org/paper-occupancy-grid-matching/), [ICP-based](http://www.mrpt.org/Iterative_Closest_Point_(ICP)_and_other_matching_algorithms) for 2D scans, or based on BoW or alike for similar image query*). 
+  Note that it is not mandatory to use the same kind of sensory information for defining relative SE(2)/SE(3) poses among neighbors in the graph (e.g. 2D ICP) than for loop closure (e.g. GPS, visual images), although the framework should be robust enough to cope with 1, 2 or 3 types of simultaneous sensors installed on the robot. For multiple sensors, think about the implications of observations not being sampled at exactly the same instants. If necessary, it will be fine to assume that the robot/vehicle moves at a relatively low speed. Checkout the C++ class [`mrpt::obs::CSensoryFrame`](http://reference.mrpt.org/devel/classmrpt_1_1obs_1_1_c_sensory_frame.html) just in case it is useful here.
+Examples of "observations" extracted from "raw sensory data": 
   * A front-end for 2D laser scanners may perform ICP to other scans -> observation = relative 2D/3D poses to nearby nodes (*The GSoC code should implement at least this one*).
-  * A front-end for 2D scanners may extract FLIRT featuers -> observation = relative (range-bearing) landmarks with a descriptor. 
+  * A front-end for 2D scanners may extract FLIRT features -> observation = relative (range-bearing) landmarks with a descriptor. 
   * Stereo images, BRIEF detector -> observation = relative position of 3D features with descriptors. 
   * etc...
-
-The frontend must also face the difficult problem of detecting **loop closures** (refer to SLAM literature for the meaning of this term). Naturally, loop closure detection algorithm is strongly dependent on the nature of sensors, so different methods may be selected by the user. It is foreseeable that these methods will have a few magic parameters and thresholds, the number of such should be reduced as much as possible. (*The GSoC must implement at least one LC method, e.g. based on [gridmap matching](http://www.mrpt.org/paper-occupancy-grid-matching/) or [ICP-based](http://www.mrpt.org/Iterative_Closest_Point_(ICP)_and_other_matching_algorithms)*)
-
-2. **SLAM backend:** Accept definitions of new robot keyframes/nodes, optionally also landmarks (e.g. the LIDAR ICP frontend does not require landmarks) and constraint edges among them. The API should be general so we can plug in here one or another SLAM backend implementation easily. Supported backends: 
+2. **SLAM backend:** Accept definitions of new robot key-frames/nodes, optionally also landmarks (e.g. the LIDAR ICP frontend does not require landmarks) and constraint edges among them. The API should be general so we can plug in here one or another SLAM backend implementation easily. Supported backends: 
 
   * MRPT `mrpt::graphslam` Levenberg-Marquardt graph-SLAM optimizer (at minimum this one must be supported so the entire framework does not require more 3rd party dependencies). 
   * Optionally, other 3rd party solvers: g2o, iSAM2, etc. 
 
 **Resources:** An attempt to create such an engine was already made in 2014 but it was abandoned. The branch was deleted but is still reachable [here](https://github.com/MRPT/mrpt/pull/55/files). Take a look at the files  `libs/graphslam/include/mrpt/graphslam/GraphSlamEngine.h`, `libs/graphslam/include/mrpt/graphslam/deciders.h`, `libs/graphslam/include/mrpt/graphslam/f2f_match_icp_2d.h`,... to get an idea of one possible implementation. 
 
-Start studing the "C++ code" section in http://www.mrpt.org/Graph-SLAM_maps
+Start studying the "C++ code" section in http://www.mrpt.org/Graph-SLAM_maps
 Ideally, the framework should use the current graph SLAM implementation in `mrpt::graphslam`. Using `g2o` may be acceptable as well, but it would introduce new dependencies into MRPT and might complicate building it under Windows, which is a problem for MRPT where we try to support both GNU/Linux and Windows.
 
 * **Expected results**: The code should be able to process some datasets with odometry and 2D LIDAR, starting with the simple short loop in [`2006-01ENE-21-SENA_Telecom%20Faculty_one_loop_only.rawlog`](https://github.com/MRPT/mrpt/blob/master/share/mrpt/datasets/2006-01ENE-21-SENA_Telecom%20Faculty_one_loop_only.rawlog) but also with more complex ones like [Kenmore dataset](http://www.mrpt.org/Dataset_Kenmore_decimated_with_estimated_odometry).
