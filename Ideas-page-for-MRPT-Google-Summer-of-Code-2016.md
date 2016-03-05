@@ -177,10 +177,12 @@ Such a complete SLAM system would comprise **two parts**, which should ideally b
 
 1. **SLAM frontend:** For each kind of sensory data, process it and extract a discrete set of "observations". Examples: 
 
-  * A front-end for 2D laser scanners may perform ICP to other scans -> observation = relative 2D/3D poses to nearby nodes. (*The GSoC code should implement at least this one*)
+  * A front-end for 2D laser scanners may perform ICP to other scans -> observation = relative 2D/3D poses to nearby nodes (*The GSoC code should implement at least this one*).
   * A front-end for 2D scanners may extract FLIRT featuers -> observation = relative (range-bearing) landmarks with a descriptor. 
   * Stereo images, BRIEF detector -> observation = relative position of 3D features with descriptors. 
   * etc...
+
+The frontend must also face the difficult problem of detecting **loop closures** (refer to SLAM literature for the meaning of this term). Naturally, loop closure detection algorithm is strongly dependent on the nature of sensors, so different methods may be selected by the user. It is foreseeable that these methods will have a few magic parameters and thresholds, the number of such should be reduced as much as possible. (*The GSoC must implement at least one LC method, e.g. based on [gridmap matching](http://www.mrpt.org/paper-occupancy-grid-matching/) or [ICP-based](http://www.mrpt.org/Iterative_Closest_Point_(ICP)_and_other_matching_algorithms)*)
 
 2. **SLAM backend:** Accept definitions of new robot keyframes/nodes, optionally also landmarks (e.g. the LIDAR ICP frontend does not require landmarks) and constraint edges among them. The API should be general so we can plug in here one or another SLAM backend implementation easily. Supported backends: 
 
