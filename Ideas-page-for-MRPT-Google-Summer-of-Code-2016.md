@@ -47,11 +47,12 @@ Rules say that all communications between students and mentors **should** happen
 
 At present (Feb-2016), only a minimal part of MRPT functionality is available to ROS users, hence that many of the project ideas are aimed at **developing MRPT-powered ROS packages**.
 
-List of potential mentors:
-  - Jose Luis Blanco ([jlblancoc](https://github.com/jlblancoc))
-  - Javier G. Monroy ([JGMonroy](https://github.com/JGMonroy))
-  - Jesus Briales ([jesusbriales](https://github.com/jesusbriales))
-  - Eduardo Fernandez-Moral ([EduFdez](https://github.com/EduFdez))
+List of potential mentors (pairing of projects to mentors will be done when Google decides the number of slots assigned to MRPT):
+  - Jose Luis Blanco ([@jlblancoc](https://github.com/jlblancoc))
+  - Javier G. Monroy ([@JGMonroy](https://github.com/JGMonroy))
+  - Jesus Briales ([@jesusbriales](https://github.com/jesusbriales))
+  - Eduardo Fernandez-Moral ([@EduFdez](https://github.com/EduFdez))
+  - Sebastian Rockel ([@buzzer](https://github.com/buzzer))
 
 ***
 
