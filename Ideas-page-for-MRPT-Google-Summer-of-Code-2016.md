@@ -181,7 +181,9 @@ Such a complete SLAM system would comprise **two parts**, which should ideally b
   Note that it is not mandatory to use the same kind of sensory information for defining relative SE(2)/SE(3) poses among neighbors in the graph (e.g. 2D ICP) than for loop closure (e.g. GPS, visual images), although the framework should be robust enough to cope with 1, 2 or 3 types of simultaneous sensors installed on the robot. For multiple sensors, think about the implications of observations not being sampled at exactly the same instants. If necessary, it will be fine to assume that the robot/vehicle moves at a relatively low speed. Checkout the C++ class [`mrpt::obs::CSensoryFrame`](http://reference.mrpt.org/devel/classmrpt_1_1obs_1_1_c_sensory_frame.html) just in case it is useful here.
 Examples of "observations" extracted from "raw sensory data": 
   * A front-end for 2D laser scanners may perform ICP to other scans -> observation = relative 2D/3D poses to nearby nodes (*The GSoC code should implement at least this one*).
-  * A front-end for 2D scanners may extract FLIRT features -> observation = relative (range-bearing) landmarks with a descriptor. 
+  * A front-end for 2D scanners may extract LIDAR features -> observation = relative (range-bearing) landmarks with a descriptor. LIDAR features:
+    * FLIR (Gian Diego et al.)
+    * [Fast Keypoint Features From Laser Scanner for Robot Localization and Mapping](http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=7378896&url=http%3A%2F%2Fieeexplore.ieee.org%2Fstamp%2Fstamp.jsp%3Ftp%3D%26arnumber%3D7378896)
   * Stereo images, BRIEF detector -> observation = relative position of 3D features with descriptors. 
   * etc...
 2. **SLAM backend:** Accept definitions of new robot key-frames/nodes, optionally also landmarks (e.g. the LIDAR ICP frontend does not require landmarks) and constraint edges among them. The API should be general so we can plug in here one or another SLAM backend implementation easily. Supported backends: 
