@@ -182,7 +182,7 @@ Such a complete SLAM system would comprise **two parts**, which should ideally b
 Examples of "observations" extracted from "raw sensory data": 
   * A front-end for 2D laser scanners may perform ICP to other scans -> observation = relative 2D/3D poses to nearby nodes (*The GSoC code should implement at least this one*).
   * A front-end for 2D scanners may extract LIDAR features -> observation = relative (range-bearing) landmarks with a descriptor. LIDAR features:
-    * FLIR (Gian Diego et al.)
+    * FLIRT (Gian Diego et al.)
     * [Fast Keypoint Features From Laser Scanner for Robot Localization and Mapping](http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=7378896&url=http%3A%2F%2Fieeexplore.ieee.org%2Fstamp%2Fstamp.jsp%3Ftp%3D%26arnumber%3D7378896)
   * Stereo images, BRIEF detector -> observation = relative position of 3D features with descriptors. 
   * etc...
