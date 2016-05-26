@@ -80,3 +80,10 @@ rospy.spin()
 
 ### rbpf_slam.py
 As the original MRPT C++ example this python script/program accepts a config file and a rawlog file to get an offline rbpf-slam running. Parameters are described by the program itself, use `./rbpf_slam.py -h` to show them.
+
+## Possible dependency issues
+If when applying any of the Python samples you receive the import error "ImportError: No module named pymrpt" the libraries have not been properly added to the path.
+
+If you have installed MRPT into the usual path `/usr/local`, try reloading the cache with `sudo ldconfig`.
+
+If you have *not* installed MRPT, try manually setting the variables `LD_LIBRARY_PATH` and/or `PYTHONPATH` in your shell.
