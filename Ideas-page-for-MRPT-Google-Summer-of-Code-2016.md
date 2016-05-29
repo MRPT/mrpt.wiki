@@ -202,6 +202,13 @@ Ideally, the framework should use the current graph SLAM implementation in `mrpt
 
 ***
 
+#### Project #10: PTG visual editor
+
+(New idea for next GSoC 2017?)
+
+
+***
+
 #### New project template:
 
 * **Brief description:** 
