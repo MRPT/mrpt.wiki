@@ -12,7 +12,7 @@ For now you have to build the bindings with MRPT sources. Requirements are found
 #### Requirements
 The python bindings are built using `boost::python`. So boost is a necessary dependency. And of course pythonlibs itself:
 
-    sudo apt-get install libboost-python-dev libpython-dev
+    sudo apt-get install libboost-python-dev libpython-dev python-numpy
 
 
 ### from apt
