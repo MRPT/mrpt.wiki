@@ -118,6 +118,18 @@ In the way, `nanoflann` could be renamed something else, like `libkdt` or anythi
 
 ***
 
+#### Project #6: Improvements to Markov-Random-Fields maps (3D elevation maps, gas mapping,etc.)
+
+* **Brief description:** 
+
+* **Expected results**: 
+  * Solve the list of pending tasks associated to CHeightGridMap2D_MRF [here](https://github.com/MRPT/mrpt/issues/255).
+  * Propose ROS wrappers to MRPT elevation maps and gas maps.
+
+* **Knowledge prerequisites:** C++, Sparse algebra.
+* **Difficulty level:** Middle.
+
+
 
 ***
 
