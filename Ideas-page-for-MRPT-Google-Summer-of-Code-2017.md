@@ -66,9 +66,11 @@ With all these, you can write code for automatically reconstruct the 3D pose (SE
 
 ***
 
-#### Project #2: Extend existing ROS packages for grabbing and playing back MRPT datasets
+#### *Mini*-project #2: Extend existing ROS packages for grabbing and playing back MRPT datasets
 
 ![mrpt-datasets](http://img.youtube.com/vi/RZhMZWRplO0/mqdefault.jpg)
+
+(A proposal must comprise *two* "mini" projects to be eligible)
 
 * **Brief description:** [Many datasets](http://www.mrpt.org/robotics_datasets) are available in MRPT [Rawlog format](http://www.mrpt.org/Rawlog_Format) or can be imported to it (e.g. [Carmen](http://carmen.sourceforge.net/intro.html) logs). ROS log format (rosbag) is incompatible, so run-time or off-line conversion tools are required if Rawlog datasets want to be used in a ROS application.
   * [mrpt_rawlog](http://wiki.ros.org/mrpt_rawlog) ROS wiki page of existing packages. Very limited set of sensors are implemented at present.
@@ -129,6 +131,20 @@ In the way, `nanoflann` could be renamed something else, like `libkdt` or anythi
 * **Knowledge prerequisites:** C++, Sparse algebra.
 * **Difficulty level:** Middle.
 
+
+***
+
+#### *Mini*-project #7: Proposal to port existing website to a static generator system
+
+(A proposal must comprise *two* "mini" projects to be eligible)
+
+* **Brief description:** Propose a plan to port http://www.mrpt.org/ from WordPress to an appropriate modern static-page generator (e.g. Pelican). This includes writing small plugins (Python?) or templates to handle special pages with a particular, normalized form (e.g. [datasets](http://www.mrpt.org/robotics_datasets)).
+
+* **Expected results**: 
+  * Replicate all content in http://www.mrpt.org/ from a static HTML generator.
+
+* **Knowledge prerequisites:** Python, HTML5, CSS.
+* **Difficulty level:** Middle-Low.
 
 
 ***
