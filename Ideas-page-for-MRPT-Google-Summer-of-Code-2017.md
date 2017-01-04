@@ -50,7 +50,61 @@ List of potential mentors (pairing of projects to mentors will be done when Goog
 
 ***
 
-#### Project #1: Robust SLAM/localization with artificial visual landmarks and stereo vision
+#### Project #1: Web-based UI
+
+* **Brief description:** Robots are quickly becoming part of the Internet of Things. Naturally, a web-based UI is ideal for an Internet connected robot. You will be providing a web-based UI for MRPT. The backend RESTful web service must be able to interact with a native MRPT application and the frontend must be able to run in a Chrome browser. You will use a MVC design pattern, so that new web applications can be easily developed and maintained. A native C++ WebSocket library such as libwebsockets should be used to efficiently stream real-time data from the MRPT app to the browser.
+
+* **Expected results**:
+At least two applications. The applications may be web-based clones similar to a current wxwidget applications. At least one application must be able to render robot poses, observations and maps in 3D using real-time data.
+
+* **Knowledge prerequisites:** C++, WebSockets, REST, MVC, JavaScript(e.g. AngularJS, socket.io), WebGL
+* **Difficulty level:** Middle
+
+***
+
+#### Project #2: Algorithm improvements to KD-Tree module: applications to ICP
+
+![mrpt_icp_demo](http://img.youtube.com/vi/GA06nU3drhc/mqdefault.jpg)
+
+* **Brief description:** [`nanoflann`](https://github.com/jlblancoc/nanoflann/) is a children project from MRPT, born as a smaller and faster version of the widely-used (OpenCV, PCL) FLANN C++ library for kd-tree neighbor search. `nanoflann` is especially efficient for **finding nearest neighbors** in 2D/3D point clouds, an operation at the heart of most [ICP algorithms](https://en.wikipedia.org/wiki/Iterative_closest_point) for robot SLAM and localization. 
+A key feature missing from `nanoflann` is the ability to support dynamic point clouds: at present, adding just 1 point to a pointcloud of 1e6 points would force rebuilding the kd-tree index, a costly operation. The goal of this project would be, among other minor improvements, the introduction of two **dynamic strategies**: (a) rebuild threshold, and (b) the [logarithm method](http://www.cse.cuhk.edu.hk/~taoyf/course/wst501/notes/lec11.pdf). In theory, (b) is better, but both should be implemented and benchmarked, among them, and other kd-tree C++ libraries, so we could be an informed decision about which is the most efficient implementation we should use in MRPT and other robotics software.
+In the way, `nanoflann` could be renamed something else, like `libkdt` or anything even more creative!
+* **Expected results**: An improved version of `nanoflann`, capable of handling dynamic datasets efficiently. MRPT ICP, perhaps after modifications, should build against the new kd-tree code. The results of the above mentioned benchmark, along with run-time improvements of ICP runs over public datasets of 3D point clouds.
+* **Knowledge prerequisites:** C++, algorithms complexity analysis.
+* **Difficulty level:** Middle.
+
+***
+
+#### Project #3: Full develop of mvsim
+
+* **Brief description:** [mvsim](https://github.com/ual-arm-ros-pkg/mvsim) is a children project of MRPT that allows real-time dynamic simulation of multiple vehicles.
+
+* **Expected results**: 
+  * XXX
+
+* **Knowledge prerequisites:** C++, Dynamics/Mechanics.
+* **Difficulty level:** Middle.
+
+
+***
+
+#### Project #4: New GUI app to visualize and edit robot-made maps
+
+* **Brief description:** 
+  * During 2005-2008 there existed a complex GUI application with this purpose called `SimpleMapsViewer`, but it was Windows-only (written in Borland C++ Builder!) so it was dropped when MRPT became crossplatform. 
+  * It is strongly recommended to have a look at a working snapshot of the old app (from 2008!) to get an idea of the expected basic functionality: [SimpleMapsViewer-MRPT-0.5.3-win32.zip](http://ingmec.ual.es/~jlblanco/downloads/SimpleMapsViewer-MRPT-0.5.3-win32.zip) Use: Extract the ZIP, execute `SimpleMapsViewer.exe` and load the example map file `localization_demo.simplemap`.
+  * At present, the only similar app in MRPT is [observations2map](http://www.mrpt.org/list-of-mrpt-apps/application-observations2map/), which allows generating metric map but without a GUI and without edit possibilities.
+
+* **Expected results**: A new GUI app should be able to load recent versions of MRPT simple maps as generated from ICP-SLAM or RBPF-SLAM. The app must allow inspecting the raw observations (at least, 2D LIDAR scans and monocular and stereo images) and generate one or more metric maps according to user-given parameters, e.g. 2D point clouds, 2D occupancy grid maps, a 3D octomap, etc.
+
+* **Knowledge prerequisites:** C++, GUI design (Qt or wxWidgets).
+
+* **Difficulty level:** Middle
+
+
+
+
+#### Project #5: Robust SLAM/localization with artificial visual landmarks and stereo vision
 
 * **Brief description:** Design a set of ["QR code-like"](https://en.wikipedia.org/wiki/QR_code) bidimensional markers suitable for recognition from several meters away, write (or integrate existing? [AprilTags](https://april.eecs.umich.edu/wiki/index.php/AprilTags)?) C++ code to detect and unequivocally identify them by some unique ID numbers in stereo images. A set of non-aligned points (a bidi array of corners?) must be detected with (sub)pixel accuracy to enable the optimization algorithm to converge to a non-degenerate solution.
 With all these, you can write code for automatically reconstruct the 3D pose (SE3) of all markers **and** the exact trajectory of the camera. This is called Bundle Adjustment or SLAM, and consists in solving an optimization problem, most of its pieces already implemented in MRPT. Also, once a map of markers is generated, one can run the optimization for the camera poses only, allowing accurate and robust localization, with applications to autonomous vehicle navigation, augmented reality, etc. 
@@ -66,7 +120,7 @@ With all these, you can write code for automatically reconstruct the 3D pose (SE
 
 ***
 
-#### *Mini*-project #2: Extend existing ROS packages for grabbing and playing back MRPT datasets
+#### *Mini*-project #XX: Extend existing ROS packages for grabbing and playing back MRPT datasets
 
 ![mrpt-datasets](http://img.youtube.com/vi/RZhMZWRplO0/mqdefault.jpg)
 
@@ -77,21 +131,6 @@ With all these, you can write code for automatically reconstruct the 3D pose (SE
 * **Expected results**: Being able to view all/most sensory data from a complex Rawlog dataset, e.g. [Málaga Urban Dataset](http://www.mrpt.org/MalagaUrbanDataset), in ROS RViz. It may be done via run-time on-the-fly conversion (easier) or by a new command-line tool capable of converting among `rawlog` and `rosbag` formats (harder).
 * **Knowledge prerequisites:** C++, GNU/Linux.
 * **Difficulty level:** Low / Middle-Low.
-
-***
-
-#### Project #3: New GUI app to visualize and edit robot-made maps
-
-* **Brief description:** 
-  * During 2005-2008 there existed a complex GUI application with this purpose called `SimpleMapsViewer`, but it was Windows-only (written in Borland C++ Builder!) so it was dropped when MRPT became crossplatform. 
-  * It is strongly recommended to have a look at a working snapshot of the old app (from 2008!) to get an idea of the expected basic functionality: [SimpleMapsViewer-MRPT-0.5.3-win32.zip](http://ingmec.ual.es/~jlblanco/downloads/SimpleMapsViewer-MRPT-0.5.3-win32.zip) Use: Extract the ZIP, execute `SimpleMapsViewer.exe` and load the example map file `localization_demo.simplemap`.
-  * At present, the only similar app in MRPT is [observations2map](http://www.mrpt.org/list-of-mrpt-apps/application-observations2map/), which allows generating metric map but without a GUI and without edit possibilities.
-
-* **Expected results**: A new GUI app should be able to load recent versions of MRPT simple maps as generated from ICP-SLAM or RBPF-SLAM. The app must allow inspecting the raw observations (at least, 2D LIDAR scans and monocular and stereo images) and generate one or more metric maps according to user-given parameters, e.g. 2D point clouds, 2D occupancy grid maps, a 3D octomap, etc.
-
-* **Knowledge prerequisites:** C++, GUI design (Qt or wxWidgets).
-
-* **Difficulty level:** Middle
 
 ***
 
@@ -107,31 +146,6 @@ With all these, you can write code for automatically reconstruct the 3D pose (SE
 
 ***
 
-#### Project #5: Algorithm improvements to KD-Tree module: applications to ICP
-
-![mrpt_icp_demo](http://img.youtube.com/vi/GA06nU3drhc/mqdefault.jpg)
-
-* **Brief description:** [`nanoflann`](https://github.com/jlblancoc/nanoflann/) is a children project from MRPT, born as a smaller and faster version of the widely-used (OpenCV, PCL) FLANN C++ library for kd-tree neighbor search. `nanoflann` is especially efficient for **finding nearest neighbors** in 2D/3D point clouds, an operation at the heart of most [ICP algorithms](https://en.wikipedia.org/wiki/Iterative_closest_point) for robot SLAM and localization. 
-A key feature missing from `nanoflann` is the ability to support dynamic point clouds: at present, adding just 1 point to a pointcloud of 1e6 points would force rebuilding the kd-tree index, a costly operation. The goal of this project would be, among other minor improvements, the introduction of two **dynamic strategies**: (a) rebuild threshold, and (b) the [logarithm method](http://www.cse.cuhk.edu.hk/~taoyf/course/wst501/notes/lec11.pdf). In theory, (b) is better, but both should be implemented and benchmarked, among them, and other kd-tree C++ libraries, so we could be an informed decision about which is the most efficient implementation we should use in MRPT and other robotics software.
-In the way, `nanoflann` could be renamed something else, like `libkdt` or anything even more creative!
-* **Expected results**: An improved version of `nanoflann`, capable of handling dynamic datasets efficiently. MRPT ICP, perhaps after modifications, should build against the new kd-tree code. The results of the above mentioned benchmark, along with run-time improvements of ICP runs over public datasets of 3D point clouds.
-* **Knowledge prerequisites:** C++, algorithms complexity analysis.
-* **Difficulty level:** Middle.
-
-***
-
-#### Project #6: Full develop of mvsim
-
-* **Brief description:** [mvsim](https://github.com/ual-arm-ros-pkg/mvsim) is a children project of MRPT that allows real-time dynamic simulation of multiple vehicles.
-
-* **Expected results**: 
-  * XXX
-
-* **Knowledge prerequisites:** C++, Dynamics/Mechanics.
-* **Difficulty level:** Middle.
-
-
-***
 
 #### *Mini*-project #7: Proposal to port existing website to a static generator system
 
