@@ -76,12 +76,20 @@ In the way, `nanoflann` could be renamed something else, like `libkdt` or anythi
 
 ***
 
-#### Project #3: Full develop of mvsim
+#### Project #3: Continue the development of mvsim
 
-* **Brief description:** [mvsim](https://github.com/ual-arm-ros-pkg/mvsim) is a children project of MRPT that allows real-time dynamic simulation of multiple vehicles.
+[![MvSim intro](https://img.youtube.com/vi/xMUMjEG8xlk/0.jpg)](https://www.youtube.com/watch?v=xMUMjEG8xlk)
+
+* **Brief description:** [mvsim](https://github.com/ual-arm-ros-pkg/mvsim) is a children project of MRPT that allows real-time dynamic simulation of multiple vehicles. 
+MultiVehicle simulator (mvsim) is a lightweight, realistic dynamical simulator for 2D ("2.5D") vehicles and robots. 
+It is tailored to analysis of vehicle dynamics, wheel-ground contact forces and accurate simulation of typical robot sensors (e.g. laser scanners). It includes a C++ library `mvsim`, a standalone app and a ROS node. 
 
 * **Expected results**: 
-  * XXX
+  * Improve the existing prototype vehicle models to have more realistic kinematics and dynamics. A central point is fully understanding the forces involved in the vehicle propulsion, tire-ground interaction, etc.
+  * Maintenance of documentation explaining the Mechanical/Physics models, the existing (and newly created) APIs, etc.
+  * Integration with MATLAB (via MEX and Matlab classes).
+  * Simple C++ and/or MATLAB examples demonstrating different interesting behavior: vehicle slippage, slipping angle while maneuvering, a vehicle pushing a heavy block, etc. (Many of these are already there, but should be sorted, documented, etc.)
+  * (Optional) Create new vehicle models, e.g. a tractor.
 
 * **Knowledge prerequisites:** C++, Dynamics/Mechanics.
 * **Difficulty level:** Middle.
