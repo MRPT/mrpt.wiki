@@ -47,7 +47,8 @@ Rules say that all communications between students and mentors **should** happen
 List of potential mentors (pairing of projects to mentors will be done when Google decides the number of slots assigned to MRPT):
   - Jose Luis Blanco ([@jlblancoc](https://github.com/jlblancoc))
   - Hunter Laux ([@jolting](https://github.com/jolting))
-  - ...
+  - Javier G. Monroy ([@JGMonroy](https://github.com/JGMonroy))
+  - Jesus Briales ([@jesusbriales](https://github.com/jesusbriales))
 
 ***
 
