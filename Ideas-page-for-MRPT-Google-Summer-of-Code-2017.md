@@ -144,7 +144,7 @@ With all these, you can write code for automatically reconstruct the 3D pose (SE
 
 ***
 
-#### Project #4: Port `mrpt::gui` GUI classes from wxWidgets to Qt
+#### Project #6: Port `mrpt::gui` GUI classes from wxWidgets to Qt
 
 ![mrpt_screenshot_example_opengl_objects_demo](http://www.mrpt.org/wp-content/uploads/2013/10/screenshot_example_opengl_objects_demo.png)
 
