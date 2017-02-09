@@ -50,6 +50,7 @@ List of potential mentors (pairing of projects to mentors will be done when Goog
   - Javier G. Monroy ([@JGMonroy](https://github.com/JGMonroy))
   - Jesus Briales ([@jesusbriales](https://github.com/jesusbriales))
   - Emilio Sanjurjo ([@EmilioSanjurjo](https://github.com/EmilioSanjurjo))
+  - Eduardo Fernandez-Moral ([@EduFdez](https://github.com/EduFdez))
 
 ***
 
