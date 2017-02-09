@@ -7,7 +7,8 @@
 * [GSoC2017 website](http://g.co/gsoc). It is **fundamental** to read all rules and documents from Google before writing a proposal.
 * GSoC [mailing list](https://groups.google.com/forum/#!forum/google-summer-of-code-discuss): You can ask general questions here.
 * [GSoC 2017 timeline](https://developers.google.com/open-source/gsoc/timeline)
-* XXXXX: **Students can apply in this period only!**
+* **March 20 16:00 UTC-April 3 16:00 UTC**: **Students can apply in this period only!**
+
 
 Being accepted as a GSoC student is a quite competitive process. Please, if you wish to submit a proposal, consider becoming familiar with the involved technologies first. Simply copying and pasting from this page will not be accepted.
 
