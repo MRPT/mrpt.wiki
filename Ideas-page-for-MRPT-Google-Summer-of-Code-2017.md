@@ -177,7 +177,7 @@ With all these, you can write code for automatically reconstruct the 3D pose (SE
 ***
 
 
-#### Project #9: Implement a state-of-the-art `graph-slam` solver, SE-Sync
+#### Project #8: Implement a state-of-the-art `graph-slam` solver, SE-Sync
 
 * **Brief description:** The goal is writing a novel C++ class for optimizing graph-SLAM maps (a SLAM backend).
 We in MRPT do our best to bring to life cutting-edge advancements in the field of SLAM.
