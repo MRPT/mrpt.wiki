@@ -49,7 +49,7 @@ List of potential mentors (pairing of projects to mentors will be done when Goog
   - Jose Luis Blanco ([@jlblancoc](https://github.com/jlblancoc))
   - Hunter Laux ([@jolting](https://github.com/jolting))
   - Javier G. Monroy ([@JGMonroy](https://github.com/JGMonroy))
-  - Jesus Briales ([@jesusbriales](https://github.com/jesusbriales))
+  - Jesus Briales ([@jbriales](https://github.com/jbriales))
   - Emilio Sanjurjo ([@EmilioSanjurjo](https://github.com/EmilioSanjurjo))
   - Eduardo Fernandez-Moral ([@EduFdez](https://github.com/EduFdez))
   - Francisco Ángel Moreno-Dueñas ([@famoreno](https://github.com/famoreno))
