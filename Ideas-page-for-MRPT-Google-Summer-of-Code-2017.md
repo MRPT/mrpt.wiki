@@ -313,7 +313,21 @@ in case that is a plus for you :)
 * **Knowledge prerequisites:** C++, graphSLAM
 * **Difficulty level:** Middle/High
 
+#### Project #9: GUI app to benchmark image feature detectors and descriptors:
 
+* **Brief description:** Computer vision-based applications for robotics typically rely on extracting meaningful features from images (usually keypoints) that are later used to perform visual odometry, SLAM, place recognition, etc. These features are generally augmented with some sort of local descriptor that identifies them. There is a large bunch of methods for detecting/describing such features, each one of them with special properties that make them more suitable for certain applications/datasets (e.g. SIFT, SURF, FAST, ORB, AKAZE, LATCH, LSD/BLD (lines), etc.). Some of the detectors already provide descriptors but some of them do not, so different combinations of detectors and descriptors can be used. Most of these methods are already implemented in OpenCV.
+
+* **Expected results**: A new GUI application that provides a benchmark for such detectors and descriptors, so that an user can open a rawlog file with image observations (or a folder with images) and then select a certain detector/descriptor that is applied to either a certain image (or pair of images if it is a stereo dataset) or the whole dataset. A set of metrics regarding their performance must be provided as the outcome, e.g.:
+
+- *(Detectors)*: Repeatability, dispersion on the image, computational cost, number of found points, etc.
+- *(Descriptors)*: Percentage of matches, descriptor distance between close matches, false positives/negatives, computational cost, etc.
+
+The app should allow the user to tune the parameters/thresholds for the detectors and descriptors, as well as to provide some basic options such as activate/deactivate non-maximal suppression, activate/deactivate robust stereo matching, image decimation, forward and backward step-by-step play of the images and features to allow the user to inspect the evolution of the performance, application of the detector/descriptor to certain images, etc.
+
+It should be easy to add new detectors/descriptors in the future.
+
+* **Knowledge prerequisites:** C++, OpenCV, computer vision, GUI design (Qt or wxWidgets)
+* **Difficulty level:** Middle
 
 ***
 
@@ -321,5 +335,5 @@ in case that is a plus for you :)
 
 * **Brief description:** 
 * **Expected results**: 
-* **Knowledge prerequisites:**
-* **Difficulty level:**
+* **Knowledge prerequisites:** C++, OpenCV, computer vision, GUI design (Qt or wxWidgets)
+* **Difficulty level:** Middle
