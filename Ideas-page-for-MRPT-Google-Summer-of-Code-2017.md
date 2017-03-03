@@ -303,6 +303,10 @@ The new method should be also eligible from the [`graph-slam engine` aplication]
 making it useful for more complex and reallistic datsets provided in the MRPT rawlog format.
 
 Note that the code above should be templatized for handling both 2D and 3D cases at once.
+Also note that, in order to keep the integration within MRPT and dependency issues simpler,
+the present project should be addressed as a novel repository (within the MRPT organization,
+such as the [SRBA module](https://github.com/MRPT/srba)).
+
 
 The outcome of the proposed project should constitute
 the *first* certifiably globally optimal C++ solver for Graph-Solver,
