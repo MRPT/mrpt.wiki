@@ -136,20 +136,6 @@ With all these, you can write code for automatically reconstruct the 3D pose (SE
 
 ***
 
-#### *Mini*-project #XX: Extend existing ROS packages for grabbing and playing back MRPT datasets
-
-![mrpt-datasets](http://img.youtube.com/vi/RZhMZWRplO0/mqdefault.jpg)
-
-(A proposal must comprise *two* "mini" projects to be eligible)
-
-* **Brief description:** [Many datasets](http://www.mrpt.org/robotics_datasets) are available in MRPT [Rawlog format](http://www.mrpt.org/Rawlog_Format) or can be imported to it (e.g. [Carmen](http://carmen.sourceforge.net/intro.html) logs). ROS log format (rosbag) is incompatible, so run-time or off-line conversion tools are required if Rawlog datasets want to be used in a ROS application.
-  * [mrpt_rawlog](http://wiki.ros.org/mrpt_rawlog) ROS wiki page of existing packages. Very limited set of sensors are implemented at present.
-* **Expected results**: Being able to view all/most sensory data from a complex Rawlog dataset, e.g. [Málaga Urban Dataset](http://www.mrpt.org/MalagaUrbanDataset), in ROS RViz. It may be done via run-time on-the-fly conversion (easier) or by a new command-line tool capable of converting among `rawlog` and `rosbag` formats (harder).
-* **Knowledge prerequisites:** C++, GNU/Linux.
-* **Difficulty level:** Low / Middle-Low.
-
-***
-
 #### Project #6: Port `mrpt::gui` GUI classes from wxWidgets to Qt
 
 ![mrpt_screenshot_example_opengl_objects_demo](http://www.mrpt.org/wp-content/uploads/2013/10/screenshot_example_opengl_objects_demo.png)
@@ -334,6 +320,19 @@ It should be easy to add new detectors/descriptors in the future.
 
 * **Knowledge prerequisites:** C++, OpenCV, computer vision, GUI design (Qt or wxWidgets)
 * **Difficulty level:** Middle
+
+***
+#### *Mini*-project #10: Extend existing ROS packages for grabbing and playing back MRPT datasets
+
+![mrpt-datasets](http://img.youtube.com/vi/RZhMZWRplO0/mqdefault.jpg)
+
+(A proposal must comprise *two* "mini" projects to be eligible)
+
+* **Brief description:** [Many datasets](http://www.mrpt.org/robotics_datasets) are available in MRPT [Rawlog format](http://www.mrpt.org/Rawlog_Format) or can be imported to it (e.g. [Carmen](http://carmen.sourceforge.net/intro.html) logs). ROS log format (rosbag) is incompatible, so run-time or off-line conversion tools are required if Rawlog datasets want to be used in a ROS application.
+  * [mrpt_rawlog](http://wiki.ros.org/mrpt_rawlog) ROS wiki page of existing packages. Very limited set of sensors are implemented at present.
+* **Expected results**: Being able to view all/most sensory data from a complex Rawlog dataset, e.g. [Málaga Urban Dataset](http://www.mrpt.org/MalagaUrbanDataset), in ROS RViz. It may be done via run-time on-the-fly conversion (easier) or by a new command-line tool capable of converting among `rawlog` and `rosbag` formats (harder).
+* **Knowledge prerequisites:** C++, GNU/Linux.
+* **Difficulty level:** Low / Middle-Low.
 
 ***
 
