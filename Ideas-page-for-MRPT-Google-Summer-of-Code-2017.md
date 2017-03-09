@@ -254,7 +254,7 @@ Some useful resources in the different directions of the project follow:
     - [Github repository](https://github.com/whuang08/ROPTLIB)
     - [Technical report](http://www.math.fsu.edu/~whuang2/pdf/ROPTLIB_11WH_techrep.pdf)
     - [User manual](http://www.math.fsu.edu/~whuang2/pdf/USER_MANUAL_for_2016-10-26.pdf)
-  - Again, you can count on mentors for regarding these libraries as well.
+  - Again, you can count on mentors regarding these libraries as well.
 
 - Related MRPT classes and resources:
   - About Graph-SLAM:
