@@ -303,6 +303,15 @@ and as such has a high potential for publication
 of the results in renowned robotics conferences,
 in case that is a plus for you :)
 
+
+**IMPORTANT NOTE:** Given the complexity of this topic,
+we ask potential candidates to provide some real C++ examples
+(e.g. via GitHub, GitLab repo) that build cleanly
+and solve some related but simpler problems involved in this project.
+Please follow the guidelines in
+[this document](http://mapir.isa.uma.es/jbriales/GSOC_project8_assessment.pdf).
+
+
 * **Knowledge prerequisites:** C++, graphSLAM
 * **Difficulty level:** Middle/High
 
