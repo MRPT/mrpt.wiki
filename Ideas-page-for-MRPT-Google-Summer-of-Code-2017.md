@@ -346,6 +346,19 @@ It should be easy to add new detectors/descriptors in the future.
 
 ***
 
+#### Project #11: GUI app for extrinsic calibration of visual and range sensors:
+
+* **Brief description:** Using a combination of several sensors in a robotic platform is a common approach to obtain relevant information of the robot environment. This information is put into a common frame of reference by means of the extrinsic calibration of the sensor system, i.e. the relative 3D poses of the different sensors. The objective of this project is to build a GUI application to estimate the extrinsic calibration of different types of sensor systems from their own readings (the observation of the scene provides useful information to find the extrinsic calibration). In order to obtain the extrinsic calibration, a cost function is usually minimized depending on geometric restrictions using scene features (like lines and planes) or sensor ego-motion (the motion of each sensor is estimated independently and their trajectories are matched to obtain the extrinsic calibration).
+
+* **Expected results**: A new GUI application that opens a rawlog file containing a sequence of observations from several sensors (e.g.: a set of [range cameras](http://mapir.isa.uma.es/varevalo/drafts/fernandez2014ecr.pdf), a set of [2D range sensors (LiDARs)](http://mapir.isa.uma.es/varevalo/drafts/fernandez2015extrinsic.pdf), or a [RGB and a range camera](http://www.mrpt.org/tutorials/programming/miscellaneous/kinect-calibration/)). The implementation of these examples using both scene features and ego-motion is required in this project. The app must show a 3D reconstruction of the scene using the computed calibration (when possible). The app must also allow the user to switch the calibration method, when several calibration methods can be applied to a particular sensor system, to compare visually their results.
+
+The app should allow the user to tune the parameters/thresholds for the detectors and descriptors, as well as to provide some basic options such as activate/deactivate non-maximal suppression, activate/deactivate robust stereo matching, image decimation, forward and backward step-by-step play of the images and features to allow the user to inspect the evolution of the performance, application of the detector/descriptor to certain images, etc.
+
+* **Knowledge prerequisites:** C++, OpenCV, computer vision, GUI design (Qt or wxWidgets)
+* **Difficulty level:** Middle
+
+***
+
 #### New project template:
 
 * **Brief description:** 
