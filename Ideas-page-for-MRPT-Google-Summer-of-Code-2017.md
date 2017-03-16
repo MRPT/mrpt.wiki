@@ -99,6 +99,10 @@ It is tailored to analysis of vehicle dynamics, wheel-ground contact forces and 
   * Simple C++ and/or MATLAB examples demonstrating different interesting behavior: vehicle slippage, slipping angle while maneuvering, a vehicle pushing a heavy block, etc. (Many of these are already there, but should be sorted, documented, etc.)
   * (Optional) Create new vehicle models, e.g. a tractor.
 
+* Pointers to main source code locations where lies the current implementation of the vehicle/wheels dynamics equations:
+  * Evaluation of forces at each wheel: https://github.com/ual-arm-ros-pkg/mvsim/blob/master/libmvsim/src/VehicleBase.cpp#L273
+  * Implementation of one wheel dynamics: https://github.com/ual-arm-ros-pkg/mvsim/blob/master/libmvsim/src/FrictionModels/DefaultFriction.cpp#L42
+
 * **Knowledge prerequisites:** C++, Dynamics/Mechanics.
 * **Difficulty level:** Middle.
 
