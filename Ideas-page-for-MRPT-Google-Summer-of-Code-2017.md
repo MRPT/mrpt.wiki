@@ -41,6 +41,8 @@ Student projects **will be paid only if**:
 
 Rules say that all communications between students and mentors **should** happen in public: please, use the MRPT mailing list or GitHub comments in pull-requests or commits whenever possible, before and during GSoC.
 
+**Update:** We have created a slack channel for answering questions and providing feedback during the GSoC period. You can sign up using [https://mrpt-gsoc.herokuapp.com/](https://mrpt-gsoc.herokuapp.com/)
+
 ***
 
 ### Ideas list for GSoC 2017
