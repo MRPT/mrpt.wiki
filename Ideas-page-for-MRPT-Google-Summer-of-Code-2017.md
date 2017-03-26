@@ -58,6 +58,7 @@ List of potential mentors (pairing of projects to mentors will be done when Goog
   - Eduardo Fernandez-Moral ([@EduFdez](https://github.com/EduFdez))
   - Francisco Ángel Moreno-Dueñas ([@famoreno](https://github.com/famoreno))
   - Feroze Naina ([@feroze](https://github.com/feroze))
+  - Nikos Koukis ([@bergercookie](https://github.com/bergercookie))
 
 ***
 
