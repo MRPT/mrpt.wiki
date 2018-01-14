@@ -1,7 +1,7 @@
 **Table of contents**
  * [1. Important information for Students](#important-information-for-students)
  * [2. Students interested in applying](#students-interested-in-applying)
- * [3. Ideas list for GSoC2017](#ideas-list-for-gsoc-2017)
+ * [3. Ideas list for this year GSoC](#ideas-list-for-gsoc)
 
 ### Important information for Students
 * [GSoC website](http://g.co/gsoc). It is **fundamental** to read all rules and documents from Google before writing a proposal.
@@ -45,7 +45,7 @@ Rules say that all communications between students and mentors **should** happen
 
 ***
 
-### Ideas list for GSoC 2018
+### Ideas list for GSoC
 
 [MRPT](http://www.mrpt.org/) provides developers with portable and well-tested applications and C++ libraries covering data structures and algorithms employed in common robotics research areas. [ROS](http://ros.org/) (Robot Operating System), supported by the [OSRF](http://www.osrfoundation.org/), provides libraries and tools to help software developers create robot applications. It provides hardware abstraction, device drivers, libraries, visualizers, message-passing, package management, and more.
 
