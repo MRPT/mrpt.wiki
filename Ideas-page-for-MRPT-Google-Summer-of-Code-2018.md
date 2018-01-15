@@ -62,12 +62,12 @@ List of potential mentors (pairing of projects to mentors will be done when Goog
 
 #### Project #1: Web-based UI
 
-* **Brief description:** Robots are quickly becoming part of the Internet of Things. Naturally, a web-based UI is ideal for an Internet connected robot. You will be providing a web-based UI for MRPT. The backend RESTful web service must be able to interact with a native MRPT application and the frontend must be able to run in a Chrome browser. You will use a MVC design pattern, so that new web applications can be easily developed and maintained. A native C++ WebSocket library such as libwebsockets should be used to efficiently stream real-time data from the MRPT app to the browser.
+* **Brief description:** Robots are quickly becoming part of the Internet of Things. Naturally, a web-based UI is ideal for an Internet connected robot. The additional mrpt-web library will be developed as a separate library  to compliment the current mrpt-2.0 libraries. It will provide additional functionality for sending MRPT data-structures between the c++ and html5. Boost has recently released beast, which implements http(s) and websockets. The library must utilize boost beast without exposing too many details of boost to the rest of mrpt. Additionally there must include a front-end web application written in VueJS capable of visualizing 3D data in real time over a websocket. Bonus: Make it capable of driving around and controlling a real robot.
 
 * **Expected results**:
 At least two applications. The applications may be web-based clones similar to a current wxwidget applications. At least one application must be able to render robot poses, observations and maps in 3D using real-time data.
 
-* **Knowledge prerequisites:** C++, WebSockets, REST, MVC, JavaScript(e.g. AngularJS, socket.io), WebGL
+* **Knowledge prerequisites:** C++, WebSockets, REST, MVC, JavaScript(e.g. VueJS, socket.io), WebGL
 * **Difficulty level:** Middle
 
 ***
