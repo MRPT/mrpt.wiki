@@ -109,7 +109,7 @@ gtsam ofers quite a sophisticated list of algorithms on factor-graph optimizatio
   * Implement the appropriate conversion methods MRPT <-> gtsam types (poses, edges/constraints, graphs etc.)
   * Wrap existing gtsam optimizers as a GSO class to be used in the existing [graphslam-engine MRPT application](https://www.mrpt.org/list-of-mrpt-apps/application-graphslamengine). gtsam offers a wide variety of optimizers / frameworks to use (iSAM, iSAM2, Dogleg, GaussNewton, ConjugateGradient etc.)
   * Add detailed instructions, doxygen documentation on how a user can setup gtsam
-  * Write the necessary unittests where applicable (see [GTest](https://github.com/google/googletest/)
+  * Write the necessary unittests where applicable (see [GTest](https://github.com/google/googletest/))
 
 It is important that gtsam is introduced as a generic tool in MRPT that can easily and intuitively be used as an optimization framework in later works. The student taking up this project should have this in mind and offer sane APIs and develop code that is maximally reusable.
 
@@ -136,10 +136,10 @@ V-REP is a simulation framework for robotic applications offering simulation cap
 The objective of this project is to use one of these options to port the functionalities of existing MRPT algorithms to be used in V-REP. Student may also make use of the already implemented ROS wrappers for MRPT (e.g., [mrpt-slam](https://github.com/mrpt-ros-pkg/mrpt_slam) or [mrpt-navigation](https://github.com/mrpt-ros-pkg/mrpt_navigation)
 
 * **Expected results**:
-  * V-REP extensions for at least 2 different mrpt algorithms (e.g., [icp-slam](https://www.mrpt.org/list-of-mrpt-apps/application-icp-slam/), [graphslam](https://www.mrpt.org/list-of-mrpt-apps/application-graphslamengine/)
+  * V-REP extensions for at least 2 different mrpt algorithms (e.g., [icp-slam](https://www.mrpt.org/list-of-mrpt-apps/application-icp-slam/), [graphslam](https://www.mrpt.org/list-of-mrpt-apps/application-graphslamengine/))
   * Detailed instructions on porting an MRPT algorithm to V-REP.
   * Continuous-Integration script with either Travis CI or Jenkins that verifies the successful compilation/running of the extension.
-  * Write the necessary unittests where applicable (see [GTest](https://github.com/google/googletest/)
+  * Write the necessary unittests where applicable (see [GTest](https://github.com/google/googletest/))
 
 * **Notes:**
   * Students interested in this should reason about the strategy that is to be followed for communicating with V-REP, i.e., it should not be picked at random.
