@@ -123,7 +123,7 @@ It is important that gtsam is introduced as a generic tool in MRPT that can easi
 
 
 * **Knowledge prerequisites:** CMake, C++, git, SLAM, graph-based SLAM
-* **Difficulty level: Medium** 
+* **Difficulty level:** Medium
 
 ***
 
@@ -155,7 +155,7 @@ The objective of this project is to use one of these options to port the functio
 
 
 * **Knowledge prerequisites:** CMake, C++, V-REP, ROS (Optional)
-* **Difficulty level: Medium** 
+* **Difficulty level:** Medium
 
 ***
 
