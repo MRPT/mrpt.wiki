@@ -118,7 +118,7 @@ It is important that gtsam is introduced as a generic tool in MRPT that can easi
   * [graphslam-engine app](https://www.mrpt.org/list-of-mrpt-apps/application-graphslamengine)
   * [mrpt_graphslam_2d  ROS wrapper](https://github.com/mrpt-ros-pkg/mrpt_slam/tree/master/mrpt_graphslam_2d)
   * [graphslam-engine demo](https://www.youtube.com/watch?v=4RKS2jrvsYE)
-  * [graphsalm-engine in multi-robot SLAM](https://www.youtube.com/watch?v=Pv0yvlzrcXk)
+  * [graphslam-engine in multi-robot SLAM](https://www.youtube.com/watch?v=Pv0yvlzrcXk)
   * [Discussion](https://github.com/MRPT/mrpt/issues/317) on integration of 3rd party optimization framework
 
 
