@@ -109,6 +109,7 @@ gtsam ofers quite a sophisticated list of algorithms on factor-graph optimizatio
   * Implement the appropriate conversion methods MRPT <-> gtsam types (poses, edges/constraints, graphs etc.)
   * Wrap existing gtsam optimizers as a GSO class to be used in the existing [graphslam-engine MRPT application](https://www.mrpt.org/list-of-mrpt-apps/application-graphslamengine). gtsam offers a wide variety of optimizers / frameworks to use (iSAM, iSAM2, Dogleg, GaussNewton, ConjugateGradient etc.)
   * Add detailed instructions, doxygen documentation on how a user can setup gtsam
+  * Write the necessary unittests where applicable (see [GTest](https://github.com/google/googletest/)
 
 It is important that gtsam is introduced as a generic tool in MRPT that can easily and intuitively be used as an optimization framework in later works. The student taking up this project should have this in mind and offer sane APIs and develop code that is maximally reusable.
 
@@ -123,3 +124,44 @@ It is important that gtsam is introduced as a generic tool in MRPT that can easi
 
 * **Knowledge prerequisites:** CMake, C++, git, SLAM, graph-based SLAM
 * **Difficulty level: Medium** 
+
+***
+
+#### Project #5: Port existing MRPT algorithms to be used in the V-REP simulator
+
+* **Brief description:** Port a set of existing MRPT navigation/SLAM algorithms to the V-REP simulator. 
+
+V-REP is a simulation framework for robotic applications offering simulation capabilities for a wide variety of sensors and robotics platforms. There are multiple ways of extending the simulator capabilities via either `embedded scripts`, `plugins`, `ROS nodes`, or its `remote API`. The method to be used is up to the student to decide. We'll refer to the final result (either if it's a plugin, a ROS node etc.) as the `extension`.
+
+The objective of this project is to use one of these options to port the functionalities of existing MRPT algorithms to be used in V-REP. Student may also make use of the already implemented ROS wrappers for MRPT (e.g., [mrpt-slam](https://github.com/mrpt-ros-pkg/mrpt_slam) or [mrpt-navigation](https://github.com/mrpt-ros-pkg/mrpt_navigation)
+
+* **Expected results**:
+  * V-REP extensions for at least 2 different mrpt algorithms (e.g., [icp-slam](https://www.mrpt.org/list-of-mrpt-apps/application-icp-slam/), [graphslam](https://www.mrpt.org/list-of-mrpt-apps/application-graphslamengine/)
+  * Detailed instructions on porting an MRPT algorithm to V-REP.
+  * Continuous-Integration script with either Travis CI or Jenkins that verifies the successful compilation/running of the extension.
+  * Write the necessary unittests where applicable (see [GTest](https://github.com/google/googletest/)
+
+* **Notes:**
+  * Students interested in this should reason about the strategy that is to be followed for communicating with V-REP, i.e., it should not be picked at random.
+  * Take your time to familiarize with V-REP and other projects that extend its capabilities. Make a plan with explicit deadlines on what algorithms/features are to be ported and how.
+  * Development for this project is to be completely separated from the main MRPT repo, in a way similar to the [mrpt-ros packages](https://github.com/mrpt-ros-pkg). As a result, it is very important that new functionality introduced in MRPT does not break the extension's codebase (e.g., compilation failures due to changes in the mrpt API).
+
+* **Relevant links:**
+  * http://www.coppeliarobotics.com/
+  * http://www.coppeliarobotics.com/helpFiles/en/plugins.htm
+  * http://www.coppeliarobotics.com/helpFiles/en/writingCode.htm
+  * http://www.coppeliarobotics.com/helpFiles/en/externalControllerTutorial.htm
+  * http://www.coppeliarobotics.com/helpFiles/en/rosInterfaceOverview.htm
+
+
+* **Knowledge prerequisites:** CMake, C++, V-REP, ROS (Optional)
+* **Difficulty level: Medium** 
+
+***
+
+#### Project #X: <PROJECT DESCRIPTION>
+
+* **Brief description:** XXX
+* **Expected results**: XXX
+* **Knowledge prerequisites:** XXX
+* **Difficulty level:** XXX
