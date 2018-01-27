@@ -29,7 +29,7 @@ Student projects **will be paid only if**:
 ### Students interested in applying
 
   - You **must already** be proficient in C++.
-  - Take your time to learn about [MRPT](http://www.mrpt.org/). Try watching some [YouTube videos](https://www.youtube.com/results?search_query=mrpt), reading [tutorials](http://www.mrpt.org/Tutorials), downloading it and launching demo applications, for example. Getting familiar with [ROS](http://www.ros.org/) and MRPT ROS packages would be a plus.
+  - Take your time to learn about [MRPT](http://www.mrpt.org/). Try watching some [YouTube videos](https://www.youtube.com/results?search_query=mrpt), reading [tutorials](http://www.mrpt.org/Tutorials), downloading it and launching demo applications, for example. Getting familiar with [ROS](http://www.ros.org/) and [MRPT ROS packages](https://github.com/mrpt-ros-pkg) would be a plus.
   - Take a look at the projects in the ["GSoC ideas page"](https://github.com/MRPT/mrpt/wiki/Ideas-page-for-MRPT-Google-Summer-of-Code-2018). Discuss those of your interest, or your own ideas, in the [MRPT forum/mailing list](https://groups.google.com/forum/#!forum/mrpt-users).
   - Read carefully about Google's student eligibility rules.
   - Sign up in [GSoC](https://summerofcode.withgoogle.com/) and post your **project proposal** to the MRPT Organization. Your proposal **should include**: 
@@ -95,9 +95,31 @@ At least two applications. The applications may be web-based clones similar to a
 
 ***
 
-#### New project template:
+#### Project #4: Add [gtsam](XXX) as an external dependency to MRPT
 
-* **Brief description:** 
-* **Expected results**: 
-* **Knowledge prerequisites:** 
-* **Difficulty level:** 
+* **Brief description:**
+
+> [Georgia Tech Smoothing and Mapping (gtsam)](https://research.cc.gatech.edu/borg/gtsam/) is a library of C++ classes that implement smoothing and mapping (SAM) in robotics and vision, using
+> factor graphs and Bayes networks as the underlying computing paradigm rather than sparse matrices.
+
+gtsam ofers quite a sophisticated list of algorithms on factor-graph optimization which should be quite useful in MRPT.
+
+* **Expected results**: A student taking up this project is expected to work on the following:
+  * CMake-configure gtsam as an **optional**, **external** dependency for MRPT
+  * Implement the appropriate conversion methods MRPT <-> gtsam types (poses, edges/constraints, graphs etc.)
+  * Wrap existing gtsam optimizers as a GSO class to be used in the existing [graphslam-engine MRPT application](https://www.mrpt.org/list-of-mrpt-apps/application-graphslamengine). gtsam offers a wide variety of optimizers / frameworks to use (iSAM, iSAM2, Dogleg, GaussNewton, ConjugateGradient etc.)
+  * Add detailed instructions, doxygen documentation on how a user can setup gtsam
+
+It is important that gtsam is introduced as a generic tool in MRPT that can easily and intuitively be used as an optimization framework in later works. The student taking up this project should have this in mind and offer sane APIs and develop code that is maximally reusable.
+
+* **Relevant material:**
+  * Chapter 3.2 of [this document](https://mega.nz/#!ln4znD4a!X9o_kSrAT76IaN1hLnoP83lZH6m4jay8V7UptQXVxKM)
+  * [graphslam-engine app](https://www.mrpt.org/list-of-mrpt-apps/application-graphslamengine)
+  * [mrpt_graphslam_2d  ROS wrapper](https://github.com/mrpt-ros-pkg/mrpt_slam/tree/master/mrpt_graphslam_2d)
+  * [graphslam-engine demo](https://www.youtube.com/watch?v=4RKS2jrvsYE)
+  * [graphsalm-engine in multi-robot SLAM](https://www.youtube.com/watch?v=Pv0yvlzrcXk)
+  * [Discussion](https://github.com/MRPT/mrpt/issues/317) on integration of 3rd party optimization framework
+
+
+* **Knowledge prerequisites:** CMake, C++, git, SLAM, graph-based SLAM
+* **Difficulty level: Medium** 
