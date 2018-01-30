@@ -62,9 +62,10 @@ List of potential mentors (pairing of projects to mentors will be done when Goog
 
 #### Project #1: Web-based UI
 
-* **Brief description:** Robots are quickly becoming part of the Internet of Things. Naturally, a web-based UI is ideal for an Internet connected robot. The additional mrpt-web library will be developed as a separate library  to compliment the current mrpt-2.0 libraries. It will provide additional functionality for sending MRPT data-structures between the c++ and html5. Boost has recently released beast, which implements http(s) and websockets. The library must utilize boost beast without exposing too many details of boost to the rest of mrpt. Additionally there must include a front-end web application written in VueJS capable of visualizing 3D data in real time over a websocket. Bonus: Make it capable of driving around and controlling a real robot.
+* **Brief description:** Robots are quickly becoming part of the Internet of Things. Naturally, a web-based UI is ideal for an Internet connected robot. The additional mrpt-web library will be developed as a separate library  to compliment the current mrpt-2.0 libraries. It will provide additional functionality for sending MRPT data-structures between the c++ and html5. Boost has recently released beast, which implements http(s) and websockets. The library must utilize boost beast without exposing too many details of boost to the rest of mrpt. Additionally there must include a front-end web application written in VueJS capable of visualizing 3D data in real time over a websocket. It is highly recommended that you use VueJS for your web development and use the [example](https://github.com/MRPT/mrpt-web-frontend) as a starting point. Bonus: Make it capable of driving around and controlling a real robot.
 
-* **Expected results**:
+
+* **Expected results**:, 
 At least two applications. The applications may be web-based clones similar to a current wxwidget applications. At least one application must be able to render robot poses, observations and maps in 3D using real-time data.
 
 * **Knowledge prerequisites:** C++, WebSockets, REST, MVC, JavaScript(e.g. VueJS, socket.io), WebGL
