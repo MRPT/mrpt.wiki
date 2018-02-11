@@ -134,7 +134,7 @@ It is important that gtsam is introduced as a generic tool in MRPT that can easi
 
 V-REP is a simulation framework for robotic applications offering simulation capabilities for a wide variety of sensors and robotics platforms. There are multiple ways of extending the simulator capabilities via either `embedded scripts`, `plugins`, or its `remote API`. The method to be used is up to the student to decide. We'll refer to the final result (either if it's a plugin, its remote API etc.) as the `extension`. The extension should not depend on the ROS wrappers of MRPT and should be able to run independent of that (direct communication MRPT<->V-REP
 
-The objective of this project is to use one of these options to port the functionalities of existing MRPT algorithms to be used in V-REP. Student may also make use of the already implemented ROS wrappers for MRPT (e.g., [mrpt-slam](https://github.com/mrpt-ros-pkg/mrpt_slam) or [mrpt-navigation](https://github.com/mrpt-ros-pkg/mrpt_navigation)
+The objective of this project is to use one of these options to port the functionalities of existing MRPT algorithms to be used in V-REP. Student may also make use of the already implemented ROS wrappers for MRPT (e.g., [mrpt-slam](https://github.com/mrpt-ros-pkg/mrpt_slam) or [mrpt-navigation](https://github.com/mrpt-ros-pkg/mrpt_navigation))
 
 * **Expected results**:
   * V-REP extensions for at least 2 different mrpt algorithms (e.g., [icp-slam](https://www.mrpt.org/list-of-mrpt-apps/application-icp-slam/), [graphslam](https://www.mrpt.org/list-of-mrpt-apps/application-graphslamengine/))
