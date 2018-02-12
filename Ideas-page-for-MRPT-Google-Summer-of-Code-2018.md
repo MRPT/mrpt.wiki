@@ -28,7 +28,7 @@ Student projects **will be paid only if**:
 
 ### Students interested in applying
 
-  - You **must already** be proficient in C++.
+  - You **must already** be proficient in the main language of the corresponding project (C++, JavaScript, ...).
   - Take your time to learn about [MRPT](http://www.mrpt.org/). Try watching some [YouTube videos](https://www.youtube.com/results?search_query=mrpt), reading [tutorials](http://www.mrpt.org/Tutorials), downloading it and launching demo applications, for example. Getting familiar with [ROS](http://www.ros.org/) and [MRPT ROS packages](https://github.com/mrpt-ros-pkg) would be a plus.
   - Take a look at the projects in the ["GSoC ideas page"](https://github.com/MRPT/mrpt/wiki/Ideas-page-for-MRPT-Google-Summer-of-Code-2018). Discuss those of your interest, or your own ideas, in the [MRPT forum/mailing list](https://groups.google.com/forum/#!forum/mrpt-users).
   - Read carefully about Google's student eligibility rules.
