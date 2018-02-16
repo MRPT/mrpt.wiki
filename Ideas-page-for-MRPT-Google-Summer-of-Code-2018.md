@@ -144,8 +144,8 @@ The objective of this project is to use one of these options to port the functio
 
 * **Notes:**
   * Students interested in this should reason about the strategy that is to be followed for communicating with V-REP, i.e., it should not be picked at random.
-  * Take your time to familiarize with V-REP and other projects that extend its capabilities. Make a plan with explicit deadlines on what algorithms/features are to be ported and how.
-  * Development for this project is to be completely separated from the main MRPT repo, in a way similar to the [mrpt-ros packages](https://github.com/mrpt-ros-pkg). As a result, it is very important that new functionality introduced in MRPT does not break the extension's codebase (e.g., compilation failures due to changes in the mrpt API).
+  * Take your time to familiarize with V-REP and other projects that extend its capabilities. Make a plan with *explicit deadlines* on *what* algorithms/features are to be ported and *how*.
+
 
 * **Relevant links:**
   * http://www.coppeliarobotics.com/
