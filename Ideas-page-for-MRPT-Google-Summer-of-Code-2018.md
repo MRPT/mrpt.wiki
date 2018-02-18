@@ -14,15 +14,15 @@ Being accepted as a GSoC student is a quite competitive process. Please, if you 
 
 ### How you will be evaluated if you are an accepted student
 Student projects **will be paid only if**: 
-  * 1st phase (TBD): A pull request is requested that...
+  * 1st phase (June 11-15): A pull request is requested that...
     * Builds, ideally in travis-ci
     * Has, at least, stubbed out new functionality
-  * 2nd phase (TBD): A pull request is requested that...
+  * 2nd phase (July 9-13): A pull request is requested that...
     * Same as above, plus:
     * Code has appropriate Doxygen documentation
     * Has a stubbed out example/tutorial/ROS launch file that builds/runs without errors
     * It observes the recommendations in "[How to contribute](https://github.com/MRPT/mrpt/wiki/HowToContribute)", which include [C++ style suggestions](https://github.com/MRPT/mrpt/blob/master/doc/MRPT_Coding_Style.md).
-  * Final phase (TBD): 
+  * Final phase (August 6-14): 
     * A complete pull request that builds, full Doxygen documentation, unit test if applicable, complete functionality.
     * A video (e.g. on YouTube) demonstrating your code.
 
