@@ -5,7 +5,7 @@
 * Ask questions at: [this Google group](http://www.mrpt.org/forum/) or at [stackoverflow](http://stackoverflow.com/search?q=mrpt) (please, use the tag `mrpt`!)
 
 ## Miscelaneous links
-* [[Google Summer of Code 2016 (GSoC2016)|https://github.com/MRPT/mrpt/wiki/Ideas-page-for-MRPT-Google-Summer-of-Code-2016]]
+* [[Google Summer of Code 2016 (GSoC2018)|https://github.com/MRPT/mrpt/wiki/Ideas-page-for-MRPT-Google-Summer-of-Code-2018]]
 
 ## MRPT bindings docs
 
