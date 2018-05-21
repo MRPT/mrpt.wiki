@@ -13,7 +13,7 @@ The goal is publishing and maintaining these (meta)packages:
 * [mrpt_sensors](http://wiki.ros.org/mrpt_sensors) (Work in progress!): Connect to sensors, publish observations as standard ROS topics (and optionally, 
 * [pose_cov_ops](http://wiki.ros.org/pose_cov_ops): A ROS C++ library to operate with SE(3) transformations with uncertainty (Gaussian distributions).
 
-All MRPT ROS packages **must support building against MRPT>=1.5.4** (branch `mrpt-1.5`) and MRPT>=1.9.9 (branch `master`). Unfortunately, officially released ROS packages (e.g. via `apt`) cannot be shipped with the latest MRPT version due to the restriction to remain within C++14 in ROS Melodic (mrpt master requires C++17), so all current releases ship with mrpt-1.5.
+All MRPT ROS packages **must support building against MRPT>=1.5.4** (branch `mrpt-1.5`) and MRPT>=1.9.9 (branch `master`). Unfortunately, officially released ROS packages (e.g. via `apt`) cannot be shipped with the latest MRPT version (>=1.9.9) due to the restriction to remain within C++14 in ROS Melodic (mrpt master requires C++17), so all current releases ship with mrpt-1.5.
 
 Since not all Ubuntu versions supported by our targeted ROS distributions include in their repositories a version of MRPT >= 1.5.4, we provide the following ROS packages to easily install a more modern MRPT version in a ROS-friendly way:
 * [`mrpt1`](http://wiki.ros.org/mrpt1): Ships the latest version of `mrpt-1.5`. 
