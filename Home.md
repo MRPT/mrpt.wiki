@@ -14,7 +14,7 @@
 
 ## ROS packages
 
-* [[MRPT ROS packages]]
+* [[MRPT ROS packages]] : Design rationale and updated build instructions.
 
 
 
