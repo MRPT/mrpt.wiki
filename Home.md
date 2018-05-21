@@ -12,6 +12,9 @@
 * [[MATLAB|MatlabBindings]]
 * [[Python|PythonBindings]]
 
+## ROS packages
+
+* [[MRPT ROS packages]]
 
 
 
