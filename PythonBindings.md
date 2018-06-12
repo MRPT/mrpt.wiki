@@ -18,6 +18,11 @@ The python bindings are built using `boost::python`. So boost is a necessary dep
 ### from apt
 It is planned to release the bindings as Ubuntu (apt-deb) package.
 
+Since 2018, `pymrpt` is released within the ROS package [`mrpt1`](http://wiki.ros.org/mrpt1) or [`mrpt2`](http://wiki.ros.org/mrpt2): 
+
+    sudo apt-get install ros-${ROS_DISTRO}-mrpt1
+
+
 ## Usage
 
 For the usage of the classes itself have a look at the MRPT C++ class documentation. For the already binded classes most of the common functions are included. Some of them have been re-wrapped to have more pythonic function callings and return types, for example: methods which had `&out_` variables, now usually return this, or a tuple of those, if there are more than one.
