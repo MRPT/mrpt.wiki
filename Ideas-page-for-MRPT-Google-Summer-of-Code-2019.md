@@ -71,6 +71,8 @@ Goal: efficient application design without serialization of objects, just passin
 
 See: https://github.com/MRPT/mrpt/issues/514
 
+* Project #3: Create Cython wrappers for MRPT
+
 
 * PTGs for articulated vehicles? https://github.com/MRPT/mrpt/issues/408
 
