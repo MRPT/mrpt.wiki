@@ -1,5 +1,3 @@
-(W.I.P.!)
-
 **Table of contents**
  * [1. Important information for Students](#important-information-for-students)
  * [2. Students interested in applying](#students-interested-in-applying)
@@ -62,17 +60,17 @@ List of potential mentors (pairing of projects to mentors will be done when Goog
 
 ***
 
-(List is a work in progress!)
+## Project #1: MRPT sensor nodes for ROS2
 
-* Project #1: MRPT sensor nodes for ROS2
 Goal: efficient application design without serialization of objects, just passing shared pointers. This was possible in ROS1 with nodelets, but their API is different than those of regular nodes. 
 
-* Project #2: Implement SOFT features in mrpt-vision
+##  Project #2: Implement SOFT features in mrpt-vision
 
 See: https://github.com/MRPT/mrpt/issues/514
 
-* Project #3: Create Cython wrappers for MRPT
+
+## Project #3: Create Cython wrappers for MRPT
 
 
-* PTGs for articulated vehicles? https://github.com/MRPT/mrpt/issues/408
+
 
