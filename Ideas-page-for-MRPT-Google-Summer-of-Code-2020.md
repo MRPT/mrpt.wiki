@@ -69,7 +69,18 @@ Goal: efficient application design without serialization of objects, just passin
 See: https://github.com/MRPT/mrpt/issues/514
 
 
-## Project #3: Create Cython wrappers for MRPT
+## Project #3: New Python3 wrappers for MRPT
+
+The current version of python wrappers for MRPT are written using boost-python, and special wrapping code is required to expose each class. 
+This project consists of proposing an alternative method to automate exposing the largest part of C++ MRPT libraries as possible. Examples of potential tools that may be used in a student's proposal:
+- [pybind11](https://github.com/pybind/pybind11)
+- [Cython](https://cython.org/)
+
+
+## Project #4: Extend existing MATLAB wrappers
+
+Write me.
+
 
 
 
