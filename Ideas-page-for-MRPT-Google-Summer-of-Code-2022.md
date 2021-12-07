@@ -91,5 +91,10 @@ Write me.
 See https://github.com/MRPT/mrpt/issues/677.
 
 
+## Project #7: Add octomap and 3D grid maps to robot-map-gui
+
+XXX.
+
+
 
 
