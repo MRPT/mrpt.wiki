@@ -19,3 +19,6 @@ cmake .. \
 
 make
 ```
+
+TODO:
+- Add support for ASSIMP and OpenCV as WAsm-built libs too.
