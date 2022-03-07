@@ -11,6 +11,7 @@ cmake .. \
   -DCMAKE_TOOLCHAIN_FILE=$HOME/code/emsdk/upstream/emscripten/cmake/Modules/Platform/Emscripten.cmake \
   -DCMAKE_EXE_LINKER_FLAGS="-s ASSERTIONS=1" \
   -DCMAKE_CXX_FLAGS="-s NO_DISABLE_EXCEPTION_CATCHING" \
+  -DCMAKE_REQUIRED_FLAGS="-s USE_LIBJPEG=1 -s USE_LIBPNG=1 -s USE_ZLIB=1" \
   -DMRPT_EIGEN_USE_EMBEDDED_VERSION=ON \
   -DMRPT_HAS_OPENNI2=OFF \
   -DMRPT_AUTODETECT_SIMD=OFF \
@@ -30,4 +31,21 @@ TODO:
 Threads:
 ```
   -DCMAKE_CXX_FLAGS="-s USE_PTHREADS"
+```
+
+## Crosscompiling wxWidgets
+
+```bash
+mkdir wxWidgets/build-emscripten
+cd    wxWidgets/build-emscripten
+
+cmake .. \
+  -DCMAKE_TOOLCHAIN_FILE=$HOME/code/emsdk/upstream/emscripten/cmake/Modules/Platform/Emscripten.cmake \
+  -DCMAKE_CXX_FLAGS="-s USE_LIBJPEG=1 -s USE_LIBPNG=1 -s USE_SDL=2 -s USE_ZLIB=1" \
+  -DCMAKE_REQUIRED_FLAGS="-s USE_LIBJPEG=1 -s USE_LIBPNG=1 -s USE_SDL=2 -s USE_ZLIB=1"
+
+make
+```
+
+
 ```
