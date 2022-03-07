@@ -9,7 +9,7 @@ cd    build-ems
 
 cmake .. \
   -DCMAKE_TOOLCHAIN_FILE=$HOME/code/emsdk/upstream/emscripten/cmake/Modules/Platform/Emscripten.cmake \
-  -DCMAKE_EXE_LINKER_FLAGS="-s ASSERTIONS=1" \
+  -DCMAKE_EXE_LINKER_FLAGS="-s ASSERTIONS=1 -s USE_PTHREADS" \
   -DMRPT_EIGEN_USE_EMBEDDED_VERSION=ON \
   -DMRPT_HAS_OPENNI2=OFF \
   -DMRPT_AUTODETECT_SIMD=OFF \
