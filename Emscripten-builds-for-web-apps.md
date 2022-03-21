@@ -1,6 +1,15 @@
 ## Crosscompiling MRPT to a JS library
 
+### Prerequisites
 Install Emscripten: https://emscripten.org/docs/getting_started/downloads.html
+
+Optional: Install `nodejs` to be able to run tests automatically with `make run_test_*`: 
+
+```bash 
+sudo apt install nodejs
+```
+
+### Build
 
 ```bash
 cd mrpt
