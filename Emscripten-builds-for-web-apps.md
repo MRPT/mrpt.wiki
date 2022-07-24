@@ -31,7 +31,8 @@ cmake .. \
   -DDISABLE_LIBDC1394=On \
   -DMRPT_WITH_KINECT=Off \
   -DROBOTO_BOLD_TTF_FILE=/usr/share/fonts/truetype/roboto-fontface/roboto/Roboto-Bold.ttf \
-  -DROBOTO_REGULAR_TTF_FILE=/usr/share/fonts/truetype/roboto-fontface/roboto/Roboto-Regular.ttf
+  -DROBOTO_REGULAR_TTF_FILE=/usr/share/fonts/truetype/roboto-fontface/roboto/Roboto-Regular.ttf \
+  -DENTYPO_TTF_FILE=$(pwd)/../3rdparty/nanogui/resources/entypo.ttf
 
 make
 ```
